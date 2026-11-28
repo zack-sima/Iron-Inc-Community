@@ -47,7 +47,7 @@ SOURCES = {
 }
 
 # Never publish these: Asset Store packs, bought fonts and icon packs, CC BY planet
-# maps, and audio whose licence hasn't been cleared for redistribution.
+# maps, and audio (the owner keeps music and sound effects out of the kit).
 DENY = [
     "Assets/Imported/*",
     "Assets/FlatKit/*",

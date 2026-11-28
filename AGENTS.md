@@ -20,7 +20,8 @@ The script copies committed files (git HEAD) only. It never touches files that a
 - **Our own art only.** `DENY` in the script lists bought and third-party assets: Asset Store packs
   (`Assets/Imported`, `Assets/FlatKit`, `Assets/Plugins`), the `UI_Icon_*` pack in
   `Assets/Sprites/128px`, the CC BY planet maps in `Graphics/Sprites/Tex`, fonts, and all audio
-  (licence not cleared). Ask the owner before publishing anything from those.
+  (the owner wants music and sound effects kept out). Ask the owner before publishing anything
+  from those.
 - **New kinds of assets** need a `Rule` in the script and a line in the README table.
 - Don't hand-edit synced files here. Fix them in the game repository and sync again.
 - The `.blend` files are saved by Blender 4.4. Don't open and re-save them with the 4.1 install on the

@@ -642,6 +642,12 @@
    "sha": "e40cf08137f8af33779792876b94a27f5a3588fc",
    "size": 9963177
   },
+  "Branding/Source/bg-snow-sunset-2026-11-27.webp": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/Source/bg-snow-sunset-2026-11-27.webp",
+   "sha": "94ab2945a47fe86d9b8ca008852472b82513cb4f",
+   "size": 330116
+  },
   "Branding/Source/bg-snow-sunset.webp": {
    "source": "game",
    "path": "Metadata/Steam/Art/Source/bg-snow-sunset.webp",
@@ -663,68 +669,68 @@
   "Branding/Steam/header_capsule.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/header_capsule.png",
-   "sha": "d85e9323697c707f939e6fdc84ea6b55912d5245",
-   "size": 457863
+   "sha": "cae5b2216bc19cfb1147eb47639cce8b1e7ee965",
+   "size": 494578
   },
   "Branding/Steam/header_capsule_demo.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/header_capsule_demo.png",
-   "sha": "79e70dca3347eac2671938cd0825015e8ca31704",
-   "size": 457576
+   "sha": "0d4043d45339501d94b3a40bc071a4721b556b83",
+   "size": 493197
   },
   "Branding/Steam/library_capsule.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/library_capsule.png",
-   "sha": "2226cad8f2ee00c0f3db8b59b8bf101cbe4e3eda",
-   "size": 623601
+   "sha": "e7a70aedf591e7b4428807bed9aac9ea7ac65160",
+   "size": 692679
   },
   "Branding/Steam/library_header.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/library_header.png",
-   "sha": "db0f29129247e19897ecc983669b5294e49b7e9c",
-   "size": 502130
+   "sha": "02a777ac9cd642615701050655f9b80386cc3c4a",
+   "size": 504997
   },
   "Branding/Steam/library_header_demo.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/library_header_demo.png",
-   "sha": "cd5c0d2346a2fb6aa38aca1f34c947fca1777b75",
-   "size": 477835
+   "sha": "70ccaf02eddcfb97580962293d85774a065e22fa",
+   "size": 500483
   },
   "Branding/Steam/library_hero.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/library_hero.png",
-   "sha": "c524c70f9219f0d9553bdc322fb971da5bf3184c",
-   "size": 4049877
+   "sha": "69380f03c8dc752aecd11b0a7f59cb5f43c9e5c3",
+   "size": 3982707
   },
   "Branding/Steam/library_logo.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/library_logo.png",
-   "sha": "2fb4b6d1b75aa7c9ca9d2618bd287d03ad88d9c0",
-   "size": 351846
+   "sha": "4c8d2ec083774ba726f61db23c6c66308ee8a2c9",
+   "size": 331873
   },
   "Branding/Steam/main_capsule.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/main_capsule.png",
-   "sha": "d28aec275491e4c1ff2f497eee55138feb4dc551",
-   "size": 908171
+   "sha": "e45aa817f539bc2694de152371f9a478b857c155",
+   "size": 994780
   },
   "Branding/Steam/small_capsule.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/small_capsule.png",
-   "sha": "af4a6d53afa184a3f964c420f3dfcab27a5f88c5",
-   "size": 119597
+   "sha": "231e016ea31be8556c3b5594d1b0704651c7e0d6",
+   "size": 123319
   },
   "Branding/Steam/small_capsule_demo.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/small_capsule_demo.png",
-   "sha": "ed94583c2507b119498716ec5ced65d0419618bf",
-   "size": 118831
+   "sha": "9adb528ea64042c929f886cfad03ddb51dda8ea8",
+   "size": 125032
   },
   "Branding/Steam/vertical_capsule.png": {
    "source": "game",
    "path": "Metadata/Steam/Art/PNG/vertical_capsule.png",
-   "sha": "1e6143af3cdd7cbe6dc0086f25dd4474e67d03bc",
-   "size": 755968
+   "sha": "3a136d4624807230c071af3ebbc7aefab369e922",
+   "size": 815852
   },
   "Icons/Achievements/ACH_ALL_SCIENCE.png": {
    "source": "game",

@@ -1,6 +1,7 @@
 # Animations
 
 These are the game's Unity animation files, copied as they are. Both kinds are plain-text YAML.
+To render a machine moving, start from the ready-made `.glb` files in [Exports](../Exports) instead.
 
 | Folder | Contents |
 | --- | --- |

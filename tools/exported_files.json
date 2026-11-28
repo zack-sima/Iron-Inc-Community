@@ -1,0 +1,353 @@
+{
+ "version": 1,
+ "files": {
+  "Exports/Buildings/Assembler.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/109 Assembler_DS.asset": "1f454488ee3451a9cf3f6ed9f2323e97aac222b3"
+   },
+   "size": 143700
+  },
+  "Exports/Buildings/AssemblerT2.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/217 AssemblerT2_DS.asset": "51ed80b6ac312335e166f71aad9402f324facc0d"
+   },
+   "size": 143700
+  },
+  "Exports/Buildings/Barracks.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/288 Barracks.asset": "d2d7e33c45084110abc8587f9ebc05182bb8a0dc"
+   },
+   "size": 482024
+  },
+  "Exports/Buildings/BlastFurnace.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/108 BlastFurnace_DS.asset": "212dc57bc5b2cb38671419d2c1bed6f03bd560ed"
+   },
+   "size": 188484
+  },
+  "Exports/Buildings/Caster.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/401 CasterAnimated.asset": "e80369fe59cf2888d647e1b653eb8994b9456c75"
+   },
+   "size": 226216
+  },
+  "Exports/Buildings/CombustionGenerator.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/117 CGen_DS.asset": "4b254df7c43ac5667ae5ad264761b7b7150ee666"
+   },
+   "size": 144320
+  },
+  "Exports/Buildings/Constructor.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/110 Constructor_DS.asset": "2181211142e9b6f39fb51ca4c14e2e59713af2bb"
+   },
+   "size": 182468
+  },
+  "Exports/Buildings/ConstructorT2.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/218 ConstructorT2_DS.asset": "f8a5c44e21b417444ff547eb3277bc8c45d6240b"
+   },
+   "size": 182468
+  },
+  "Exports/Buildings/ElectricFurnace.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/211 ElectricFurnace_DS.asset": "d5d5d05019c60ed8600074562d624db34e56f34c"
+   },
+   "size": 494200
+  },
+  "Exports/Buildings/FeederT1.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Belts/170 Feeder T1.asset": "44d00df5e6954c97f32b720d9982f73a57d4012d"
+   },
+   "size": 91756
+  },
+  "Exports/Buildings/FeederT2.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Belts/171 Feeder T2.asset": "ac9b6d130f0a08a17d4135607c9597daec3b9d1c"
+   },
+   "size": 91752
+  },
+  "Exports/Buildings/FluidElevator.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/245 FluidElevator 0.asset": "54d6c30322fafb79e127d43b6d7fa85fff442f87"
+   },
+   "size": 206312
+  },
+  "Exports/Buildings/FluidHopper.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/166 FluidHopper.asset": "22259a4b6d6a47c4c00e02acf51db69cbdc3c354"
+   },
+   "size": 97888
+  },
+  "Exports/Buildings/Foundry.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/400 Foundry.asset": "fb557ad4758b590cc44952ea8e2fb6d61b2d732a"
+   },
+   "size": 2176072
+  },
+  "Exports/Buildings/Furnace.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/105 Furnace_DS.asset": "aba7b43066eae2d7c25bec71ab2c9afd313b1856"
+   },
+   "size": 77268
+  },
+  "Exports/Buildings/GasCollector.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/475 GasCollector.asset": "4bf7f8b3ac4ba4fa894aa0f1d354670cf73892be"
+   },
+   "size": 1519020
+  },
+  "Exports/Buildings/Hopper.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/165 Hopper.asset": "e2444b255f60f74449266640ed46133acafd9910"
+   },
+   "size": 86968
+  },
+  "Exports/Buildings/Lab.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Lab/Lab 0.asset": "633f07c8c1e2d997659b1f3a6b2476e8f13b17d6"
+   },
+   "size": 177100
+  },
+  "Exports/Buildings/Launchpad.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/111 Launchpad_DS.asset": "a4a750b5449361b2c737e5d0cc77256f23966f05"
+   },
+   "size": 498072
+  },
+  "Exports/Buildings/Loader.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/106 Loader_DS.asset": "97b7c5c8a932434316043b46c7e48010c1b59985"
+   },
+   "size": 50320
+  },
+  "Exports/Buildings/MGTurret.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/252 turret0.asset": "57cb204f556281a2f2af4ec5d14dfaf7a69dff9f",
+    "Assets/Resources/DirectData/Entity/252 turret1.asset": "e433edcec7ddeef1d0a8c1b5ca6f20a4854076e1",
+    "Assets/Resources/DirectData/Entity/252 turret2.asset": "66911ab2b856181aa374a1440359223053be3a8f"
+   },
+   "size": 245836
+  },
+  "Exports/Buildings/MatterCreator.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/555 MatterCreator.asset": "783c38a92db08578ddfb177a83e71a3cd854ae6c"
+   },
+   "size": 208716
+  },
+  "Exports/Buildings/MegaDrill.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/123 MegaDrill.asset": "9975d2c6454ddc4a59d2b20054192a619a87dfd8"
+   },
+   "size": 2331768
+  },
+  "Exports/Buildings/OrbitalCannon.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/601 OrbitalCannon 0.asset": "07921d33416cb6499e7b1b96367a43ace43c2e33",
+    "Assets/Resources/DirectData/Entity/601 OrbitalCannon 1.asset": "cc13ef6274d072f41e9b9d9dce7ec8e15683747b",
+    "Assets/Resources/DirectData/Entity/601 OrbitalCannon 2.asset": "875b6d543a2c4c935610b8d3cbfb81782097eac9"
+   },
+   "size": 865104
+  },
+  "Exports/Buildings/PolymerPlant.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/225 PolymerPlant_DS.asset": "603b4f57aea7178704b875d87e6398519294edbe"
+   },
+   "size": 475796
+  },
+  "Exports/Buildings/Pump.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/116 Pump0_DS.asset": "7026ef844f09c0f0a7b262cd332256f99621ca6e"
+   },
+   "size": 93848
+  },
+  "Exports/Buildings/Reactor.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/432 Reactor.asset": "4bfef6a41858de7c07e43cc81070913aabf0c871"
+   },
+   "size": 1548220
+  },
+  "Exports/Buildings/ResearchReactor.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/431 ResearchReactor.asset": "bbce05fc488c46120b6f33b750177e0d0dd767db"
+   },
+   "size": 336280
+  },
+  "Exports/Buildings/RobotHub.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/113 Hub_DS.asset": "f57219c57aab3535ebf034bd13b077aa3838bc9b"
+   },
+   "size": 160176
+  },
+  "Exports/Buildings/Shipyard.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/500 Shipyard.asset": "52a889d5b3c24fe8c1709ae59155d8424d62490a"
+   },
+   "size": 432668
+  },
+  "Exports/Buildings/SilicaForge.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/455 SilicaForge.asset": "86523ac95f57119a23d66a36507c8b3847a7be28"
+   },
+   "size": 1014028
+  },
+  "Exports/Buildings/SmallDrill.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/104 Drill_DS.asset": "95489ff7da330bddd7a26f56fe37fd0bc87ce0f3"
+   },
+   "size": 359324
+  },
+  "Exports/Buildings/SolarPanel.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/606 SolarPanel_DS.asset": "95636366f4dcfde5d068c9db2757fac573cf2a4c"
+   },
+   "size": 106168
+  },
+  "Exports/Buildings/Splitter.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Belts/101 SplitterT1.asset": "0f1788d4820941b2a249ac51f5ff8162897b3615"
+   },
+   "size": 77168
+  },
+  "Exports/Buildings/SplitterT2.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Belts/216 SplitterT2.asset": "7a857e5408ef5124e76ee69539c5a77833fac194"
+   },
+   "size": 77168
+  },
+  "Exports/Buildings/SteamCondenser.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/213 SteamCondenser_DS.asset": "0d7e99072d24f82562fc5fd965ae24c59bf1e9fc"
+   },
+   "size": 467940
+  },
+  "Exports/Buildings/SteamEngine.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/119 SteamEngine_DS.asset": "315a238b9f925e57ada868082b5b611e96b3c2c9"
+   },
+   "size": 553788
+  },
+  "Exports/Buildings/Substation.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/209 Substation.asset": "818456701da2f404045cf2e719aba8355d932385"
+   },
+   "size": 808112
+  },
+  "Exports/Buildings/UnfeederT1.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Belts/175 Unfeeder T1.asset": "a81d130bab166956d1edd08b2fa35fe1afe46408"
+   },
+   "size": 91760
+  },
+  "Exports/Buildings/UnfeederT2.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Belts/176 Unfeeder T2.asset": "57c61aecddc70b89411a0825e9a2d5f60e1d99c6"
+   },
+   "size": 91756
+  },
+  "Exports/Buildings/Unloader.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/107 Unloader_DS.asset": "332a74c9a811969c5ebdfeaafca24894847fcdd4"
+   },
+   "size": 54280
+  },
+  "Exports/Buildings/WindTurbine.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Buildings/208 WindTurbine_DS.asset": "780e10d797a8fbc0ab03b08a70c9b3b9708ca80b"
+   },
+   "size": 91212
+  },
+  "Exports/Entities/ConstructionBot.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/251 ConstructionBot.asset": "b6c86fdafb83947191324e92133404fc3c3cddca"
+   },
+   "size": 83740
+  },
+  "Exports/Entities/EnemyBot.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/255 EnemyBot 0.asset": "cab66d6e5a45548d9b499b818b49839d43f2d821",
+    "Assets/Resources/DirectData/Entity/255 EnemyBot 1.asset": "d54575b7789305cb4ba0757a7c19e1d08dd69050",
+    "Assets/Resources/DirectData/Entity/255 EnemyBot 2.asset": "bc5f4003e7ae74f4b31eff61f34bbfa8f31c828a"
+   },
+   "size": 45808
+  },
+  "Exports/Entities/EnemyNest.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/257 EnemyNest.asset": "91bc985ee9d6afbc1ac1784b0a9e57ef0b44063b"
+   },
+   "size": 275748
+  },
+  "Exports/Entities/EnemyNestT2.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/266 EnemyNestT2.asset": "3d7445346c3ddaaebe630feb360b6dd78cbd5714"
+   },
+   "size": 304808
+  },
+  "Exports/Entities/EnemyNestT3.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/268 EnemyNestT3.asset": "0682c5a2dd2901bf29ecb917017070ef49986844"
+   },
+   "size": 275692
+  },
+  "Exports/Entities/EnemyTurret.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/256 EnemyTurret 0.asset": "e2590d6d61ea77a4bd8b1411f01e7bd47adb492c",
+    "Assets/Resources/DirectData/Entity/256 EnemyTurret 1.asset": "6b172ea36dbab6f30ad27dd332ad2b579e4a6369"
+   },
+   "size": 181528
+  },
+  "Exports/Entities/GatlingBot.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/253 GatlingBot 0.asset": "9343d0dd21a95c307db760e9c5f967e53b0832f5",
+    "Assets/Resources/DirectData/Entity/253 GatlingBot 1.asset": "df793a69e5372525eee57e8ae7cb86f881b06922",
+    "Assets/Resources/DirectData/Entity/253 GatlingBot 2.asset": "c214b9cb22ee67a2253e037b007c1128b502d1f9"
+   },
+   "size": 138960
+  },
+  "Exports/Entities/LaserDrone.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/289 LaserDrone 0.asset": "a4716a7dd51f151d4ab519a15165c19193f8c712",
+    "Assets/Resources/DirectData/Entity/289 LaserDrone 1.asset": "444494d3bf61c945fe6f867876c02cfff5550719",
+    "Assets/Resources/DirectData/Entity/289 LaserDrone 2.asset": "dc2faa8e2b0c6550fd62e94f34196cf38e479b5c"
+   },
+   "size": 113836
+  },
+  "Exports/Entities/Tank.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Entity/275 Tank 0.asset": "b206557b14426d040888ea704f69946c6300d5fe",
+    "Assets/Resources/DirectData/Entity/275 Tank 1.asset": "4940baf48b531c7e2ccf8da2a7cf5ae8789707f9",
+    "Assets/Resources/DirectData/Entity/275 Tank 2.asset": "06b2da40a9a8caf026519a55f0d550001d60c75d",
+    "Assets/Resources/DirectData/Entity/275 Tank 3.asset": "8056795708ec078d525e139e459ea59894fe6f23",
+    "Assets/Resources/DirectData/Entity/275 Tank 4.asset": "ade8ddc86a855accdbc032d68b4482326e2a0e1f"
+   },
+   "size": 159512
+  },
+  "Exports/Space/Battleship.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Ships/Battleship 0.asset": "2d32d17bea9325a6a780134fc8e91e3f60c64a8c",
+    "Assets/Resources/DirectData/Ships/Battleship 1.asset": "c2c7fdb22b1c1c96498ce5a7b35247678d2560be"
+   },
+   "size": 1225268
+  },
+  "Exports/Space/BattleshipTurret.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Ships/Battleship 1.asset": "c2c7fdb22b1c1c96498ce5a7b35247678d2560be"
+   },
+   "size": 117176
+  },
+  "Exports/Space/Cruiser.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Ships/Cruiser 0.asset": "897bb85de099009cd3c386bdbbe9dd1bad707669",
+    "Assets/Resources/DirectData/Ships/Cruiser 1.asset": "7672018c8193af22ee5cceb3f82cb9f863b3d107"
+   },
+   "size": 489316
+  },
+  "Exports/Space/Frigate.glb": {
+   "sources": {
+    "Assets/Resources/DirectData/Ships/1100 Frigate 1.asset": "dfb632748201fd37a14a1b86d310f902f792dde4",
+    "Assets/Resources/DirectData/Ships/1100 Frigate 2.asset": "3ff6b786f871baa2d5ed3872dafae2bd32fea5ec"
+   },
+   "size": 231620
+  }
+ }
+}

@@ -21,6 +21,7 @@ Everything here comes straight from the game's own files and is updated as the g
 | `Models/Terrain` | Dunes, ground, rock textures | `.blend`, `.png` |
 | `Models/VFX` | Smoke, muzzle flash, nuke, laser and fire textures | `.blend`, `.png` |
 | `Models/Texture` | Colour palettes the models use | `.png` |
+| `Exports` | Animated machines, units and ships in their in-game colours, ready to render | `.glb` |
 | `Animations` | Machine, ship and unit animations | Unity `.anim` / `.controller` |
 | `Icons` | Buildings, items, fluids, ships, stars, sectors, achievements | `.png` |
 | `Branding/Source` | Logo with transparency, logo plaque, key-art backgrounds | `.png`, `.webp` |
@@ -37,10 +38,18 @@ Everything here comes straight from the game's own files and is updated as the g
   Blender render looks flatter than the game.
 - A few cargo rockets use a crate texture that isn't included; those panels show pink.
 
-## Animations
+## Animated models
 
-Machines, ships and units are animated in Unity, so the clips are Unity's text format rather than
-Blender actions. [Animations/README.md](Animations/README.md) explains how to read them.
+`Exports/Buildings`, `Exports/Entities` and `Exports/Space` hold one `.glb` file per machine, unit or
+ship: the model as the game draws it, its looping animation and its in-game colours. Open them in
+Blender with **File › Import › glTF 2.0**, or in any engine or viewer that reads glTF.
+
+- The clip is called `Loop` and plays at game speed. Turrets that rise or unfold call it `Activate`.
+- Colours are the game's flat paints and metals. Toon shading, outlines and lighting aren't included.
+- Units come assembled: a tank with its turrets, a warship with its gun turrets.
+
+The raw Unity clips are in `Animations`; [Animations/README.md](Animations/README.md) explains how to
+read them.
 
 ## Credit
 

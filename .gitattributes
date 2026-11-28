@@ -1,0 +1,12 @@
+# Keep game files byte-for-byte identical on every platform.
+*.blend binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.exr binary
+*.mp4 binary
+*.anim -text
+*.controller -text
+tools/synced_files.json -diff linguist-generated

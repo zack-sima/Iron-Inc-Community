@@ -1,0 +1,4533 @@
+{
+ "files": {
+  "Animations/Clips/AssemblerAnimation.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/AssemblerAnimation.anim",
+   "sha": "65e13244e8f39f3ea95f1d74a8b91fdd7aaca10a",
+   "size": 42095
+  },
+  "Animations/Clips/Barracks.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Barracks.anim",
+   "sha": "f24df12e543000251911656ab3c663e4322576c8",
+   "size": 5167
+  },
+  "Animations/Clips/BattleshipTurret.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/BattleshipTurret.anim",
+   "sha": "e91884db6881932453aa64e09fe2fb3de7d26fd6",
+   "size": 13781
+  },
+  "Animations/Clips/BlastFurnace.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/BlastFurnace.anim",
+   "sha": "f51f269fe7cf762eda98d5d0065d256c1705a237",
+   "size": 11026
+  },
+  "Animations/Clips/Caster.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Caster.anim",
+   "sha": "e732eada02f6b9060a25c4ba15b04ace798ab992",
+   "size": 47550
+  },
+  "Animations/Clips/CombustionGenerator.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/CombustionGenerator.anim",
+   "sha": "1f032665140824cdb01011415fceebb8d509abd5",
+   "size": 394096
+  },
+  "Animations/Clips/ConstructionBot.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/ConstructionBot.anim",
+   "sha": "2af6d1abcd85ffe4ec3e4c13bb820e56832912b7",
+   "size": 5226
+  },
+  "Animations/Clips/Constructor.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Constructor.anim",
+   "sha": "0eca414689364dd69e7a2975020a80c5f7368d71",
+   "size": 41793
+  },
+  "Animations/Clips/CruiserTurret.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/CruiserTurret.anim",
+   "sha": "534e82ec3d78384187dac3bae035c43b24d9bf92",
+   "size": 5456
+  },
+  "Animations/Clips/Drill.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Drill.anim",
+   "sha": "a09a1369f0e093eadc87681b1715803a59fe6d72",
+   "size": 36576
+  },
+  "Animations/Clips/ElectricFurnace.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/ElectricFurnace.anim",
+   "sha": "dc7f9a4981023997412349c9ec36447e927718c9",
+   "size": 122155
+  },
+  "Animations/Clips/EnemyBot.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/EnemyBot.anim",
+   "sha": "1ea1f505d42ad762cfcaf8d97de80a9d10e615f9",
+   "size": 5227
+  },
+  "Animations/Clips/EnemyNest.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/EnemyNest.anim",
+   "sha": "2fd475491fd5837a3ab3263b38bf0aaffb2996fc",
+   "size": 13254
+  },
+  "Animations/Clips/EnemyTurret.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/EnemyTurret.anim",
+   "sha": "ddb4bb422d69366a5e83dff786b688757badc865",
+   "size": 10593
+  },
+  "Animations/Clips/Feeder.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Feeder.anim",
+   "sha": "738c2d1044c3c79ad1a12fe10b2bbdfcd3b14e9c",
+   "size": 21995
+  },
+  "Animations/Clips/Feeder.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Feeder.controller",
+   "sha": "f3125ee6000da63edb9d7d9d4a3845784b561858",
+   "size": 2019
+  },
+  "Animations/Clips/Foundry 1.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Foundry 1.anim",
+   "sha": "961a4c8a0c145988326cfd95ca4c98c218acdbed",
+   "size": 118629
+  },
+  "Animations/Clips/Foundry.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Foundry.anim",
+   "sha": "def6a30494f801a84cf8d8b452a3a915da6b5fba",
+   "size": 115619
+  },
+  "Animations/Clips/Frigate.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Frigate.anim",
+   "sha": "3d5e1ebb934ad4a75d3cdf896e873cb0a136b16e",
+   "size": 8616
+  },
+  "Animations/Clips/Furnace.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Furnace.anim",
+   "sha": "f13dc3c9438aebfc4d4122d720de99859cf7ae4c",
+   "size": 17821
+  },
+  "Animations/Clips/GasCollector.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/GasCollector.anim",
+   "sha": "8878b17d2d530dd45da627fa1eb8299f3ee9efc1",
+   "size": 26362
+  },
+  "Animations/Clips/GatlingBot2.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/GatlingBot2.anim",
+   "sha": "d481a70811bcfba7ab36f0c2d2f86b4d8b2270b4",
+   "size": 5178
+  },
+  "Animations/Clips/Hub.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Hub.anim",
+   "sha": "f77e7e9ce0681b25bebac0529b4b498b9ec507cf",
+   "size": 5241
+  },
+  "Animations/Clips/Lab.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Lab.anim",
+   "sha": "02839bf7f55c4e0d14b9569f275c3fc447707156",
+   "size": 30893
+  },
+  "Animations/Clips/LaunchPad.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/LaunchPad.anim",
+   "sha": "d97d9b6c3c2434e0c6562c9c698a74580d286c5d",
+   "size": 19922
+  },
+  "Animations/Clips/Loader.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Loader.anim",
+   "sha": "d10ad34bc3fa655ffe807e23b9ab688ae8ba5685",
+   "size": 26292
+  },
+  "Animations/Clips/MegaDrill.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/MegaDrill.anim",
+   "sha": "b6cf479547560da5d382ba52620a6b06da081eb8",
+   "size": 1442530
+  },
+  "Animations/Clips/New Animation.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/New Animation.anim",
+   "sha": "ec56a406a21bad47fb3d12b84f8af522f8d43850",
+   "size": 1301
+  },
+  "Animations/Clips/OrbitalCannon.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/OrbitalCannon.anim",
+   "sha": "d6e95b8376b52ee99bfa90182939b30c0f944ff0",
+   "size": 16309
+  },
+  "Animations/Clips/PolymerPlant.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/PolymerPlant.anim",
+   "sha": "fed4f951d276e71274f973745ef8387fd656e568",
+   "size": 62767
+  },
+  "Animations/Clips/Pump.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Pump.anim",
+   "sha": "3343525f683f1d9b0fb2568a9e95abebc3179779",
+   "size": 22085
+  },
+  "Animations/Clips/Reactor.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Reactor.anim",
+   "sha": "6a12c6a5da07b4a982a10d7f079174d43aae53e7",
+   "size": 37179
+  },
+  "Animations/Clips/ResearchReactor.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/ResearchReactor.anim",
+   "sha": "adc416cd2e0398e0d3fbff26dd0c9daeaa685cae",
+   "size": 15971
+  },
+  "Animations/Clips/SilicaForge.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/SilicaForge.anim",
+   "sha": "7a6043c23e60596cf61915abb636755055d0ebc4",
+   "size": 13497
+  },
+  "Animations/Clips/SteamCondenser.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/SteamCondenser.anim",
+   "sha": "31911445822d7bb92954e8872f96c7bd66867bed",
+   "size": 13134
+  },
+  "Animations/Clips/SteamEngine.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/SteamEngine.anim",
+   "sha": "419e926828f4bf6f8e7e1718b094a03a51bdbbc3",
+   "size": 83323
+  },
+  "Animations/Clips/Substation.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Substation.anim",
+   "sha": "9a25532d968d2f5678c4427b6b106ad8e1b958b2",
+   "size": 117679
+  },
+  "Animations/Clips/Tank 2.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Tank 2.anim",
+   "sha": "475bae498bf3ed27cf3f31cec43b305170b7589c",
+   "size": 5418
+  },
+  "Animations/Clips/Tank 4.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/Tank 4.anim",
+   "sha": "89d9a3060f29d327b7311c84624c29377b0059aa",
+   "size": 5354
+  },
+  "Animations/Clips/TemplatePlanet.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/TemplatePlanet.anim",
+   "sha": "013544819e530838462f3c180b8dc81458a7a1ff",
+   "size": 5122
+  },
+  "Animations/Clips/WindTurbine.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/WindTurbine.anim",
+   "sha": "63effefd2257396fa2bf8f4b2752be3a99426138",
+   "size": 5276
+  },
+  "Animations/Clips/splitter_idle.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/splitter_idle.anim",
+   "sha": "9d9f90f197cc2c24c14272be76005c90451ff07e",
+   "size": 21885
+  },
+  "Animations/Clips/unloader.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Clips/unloader.anim",
+   "sha": "729b53dc4da8ebcce50c9c69bc6010d0ce5a1191",
+   "size": 19319
+  },
+  "Animations/Controllers/Barracks.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Barracks.controller",
+   "sha": "8d0df483a64c430603a9b01e6715a7049c9fd95f",
+   "size": 2021
+  },
+  "Animations/Controllers/Battleship 1.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Battleship 1.controller",
+   "sha": "8eca938a21f4808bd773fac802d67be0b2847179",
+   "size": 2033
+  },
+  "Animations/Controllers/BlastFurnace.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/BlastFurnace.controller",
+   "sha": "865881b9f7fb411b1187872379a1b50fad345594",
+   "size": 2034
+  },
+  "Animations/Controllers/Caster.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Caster.controller",
+   "sha": "be09431f6e5c21b8bcc61c1e12f489a1cf3e8fff",
+   "size": 2020
+  },
+  "Animations/Controllers/CombustionGenerator.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/CombustionGenerator.controller",
+   "sha": "5859ba005a6a248031c1f7a1b00e4544cb0a321b",
+   "size": 2045
+  },
+  "Animations/Controllers/ConstructionBot.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/ConstructionBot.controller",
+   "sha": "7c13164f62e393431b076fd1cb19eee7bbf44fa4",
+   "size": 2038
+  },
+  "Animations/Controllers/Constructor.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Constructor.controller",
+   "sha": "101965ba0afdafed09f84340d0e7af85370aaf0f",
+   "size": 2024
+  },
+  "Animations/Controllers/Cruiser 1.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Cruiser 1.controller",
+   "sha": "870c4a30293b83601da34ea8ca93f413900a3a30",
+   "size": 2027
+  },
+  "Animations/Controllers/ElectricFurnace.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/ElectricFurnace.controller",
+   "sha": "ffb312d4871b75b07c43ecf4a65c921c8b72516e",
+   "size": 2038
+  },
+  "Animations/Controllers/EnemyBot 2.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/EnemyBot 2.controller",
+   "sha": "ce60ecc0cbacc9e8e59a3a18395df2357dab21be",
+   "size": 2829
+  },
+  "Animations/Controllers/EnemyNest.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/EnemyNest.controller",
+   "sha": "c647cfe646dd6abc2ddc928bc972e412740d8ea8",
+   "size": 2028
+  },
+  "Animations/Controllers/EnemyTurret 0.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/EnemyTurret 0.controller",
+   "sha": "4b8d568635eb0ab2151ab4205df92bc008b0bd46",
+   "size": 2034
+  },
+  "Animations/Controllers/Foundry.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Foundry.controller",
+   "sha": "1779133089f20dafbdf3831d089b3de7104170d4",
+   "size": 2021
+  },
+  "Animations/Controllers/Frigate 1.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Frigate 1.controller",
+   "sha": "58eb5047d2470de56a41985d2a4776efbfcf6c45",
+   "size": 2021
+  },
+  "Animations/Controllers/Furnace.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Furnace.controller",
+   "sha": "8da9bb3d10ddf83475c32ae9e6b768299dbf1922",
+   "size": 2021
+  },
+  "Animations/Controllers/GasCollector.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/GasCollector.controller",
+   "sha": "6860c7e40ef8f9dcf29a1501764e4070edbc6290",
+   "size": 2029
+  },
+  "Animations/Controllers/Hub.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Hub.controller",
+   "sha": "a79a66286cf8cf3840fafb68676dd275573cb054",
+   "size": 2018
+  },
+  "Animations/Controllers/Lab.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Lab.controller",
+   "sha": "3b7cf7def6fced2283d6b707e65381aafec49b95",
+   "size": 2014
+  },
+  "Animations/Controllers/LaunchPad.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/LaunchPad.controller",
+   "sha": "9f66406240f9c89206bd82347770851b20792c00",
+   "size": 2028
+  },
+  "Animations/Controllers/Loader_60.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Loader_60.controller",
+   "sha": "f3b7c0a182b0714b3c6f2bdf4c2af23c2c544640",
+   "size": 2819
+  },
+  "Animations/Controllers/MegaDrill.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/MegaDrill.controller",
+   "sha": "b6e60d2f05e88ce501ae12a3e085f0c1ab1603a6",
+   "size": 2025
+  },
+  "Animations/Controllers/OrbitalCannon 2.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/OrbitalCannon 2.controller",
+   "sha": "ec58a55b63358efac480deef5ce9b81d0289e3db",
+   "size": 2038
+  },
+  "Animations/Controllers/PlayerTank 2.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/PlayerTank 2.controller",
+   "sha": "9fc37b8a6114165c04c12dddcb50f7f66922498b",
+   "size": 2023
+  },
+  "Animations/Controllers/PlayerTank 4.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/PlayerTank 4.controller",
+   "sha": "35df6da2cb0ce563ef6ef5c3ac54655978dd1feb",
+   "size": 2028
+  },
+  "Animations/Controllers/PolymerPlant.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/PolymerPlant.controller",
+   "sha": "d9ef3d1d743a5e1586fdf34e9e96b8e593029389",
+   "size": 2029
+  },
+  "Animations/Controllers/Pump.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Pump.controller",
+   "sha": "1ac161addd07e0bddb2833d8b41263895b90119a",
+   "size": 2010
+  },
+  "Animations/Controllers/Reactor.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Reactor.controller",
+   "sha": "6df8e6ef3df0cee92ce19d0a500dceaa8cad83ee",
+   "size": 2021
+  },
+  "Animations/Controllers/ResearchReactor.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/ResearchReactor.controller",
+   "sha": "50d6a0aefe1954d8e3d3c850808e59debc494057",
+   "size": 2836
+  },
+  "Animations/Controllers/ShipYard.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/ShipYard.anim",
+   "sha": "56de5a93304715fe0e6e70504c7933cfe5723bbc",
+   "size": 26101
+  },
+  "Animations/Controllers/Silica_Forge.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Silica_Forge.controller",
+   "sha": "61b80130b9ac59e863ee0dce6c66b99aeed9c2e4",
+   "size": 2031
+  },
+  "Animations/Controllers/Splitter_20.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Splitter_20.controller",
+   "sha": "25488fe126d016c3aa84604602a52866c114e56d",
+   "size": 2027
+  },
+  "Animations/Controllers/SteamCondenser.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/SteamCondenser.controller",
+   "sha": "dfd647169daace4935f2d36aaf266d245003fb1a",
+   "size": 2036
+  },
+  "Animations/Controllers/SteamEngine.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/SteamEngine.controller",
+   "sha": "16ef050f4c57990d515574207d415b2989353392",
+   "size": 2030
+  },
+  "Animations/Controllers/Substation.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/Substation.controller",
+   "sha": "1c63bfbad390ed320842c201165ee23a3c141d3b",
+   "size": 2026
+  },
+  "Animations/Controllers/TemplatePlanet.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/TemplatePlanet.controller",
+   "sha": "9632e098bae449757e86da739ea8361ea8034df2",
+   "size": 2033
+  },
+  "Animations/Controllers/WindTurbine.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/WindTurbine.controller",
+   "sha": "d251ffdd6981813f6358265d6a119c338c8c6f9c",
+   "size": 2027
+  },
+  "Animations/Controllers/drill.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/drill.controller",
+   "sha": "e68b3c298f3b72e167a86c88ede07ff34e72f67f",
+   "size": 3409
+  },
+  "Animations/Controllers/ironinc-assembler.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/Controllers/ironinc-assembler.controller",
+   "sha": "2533d55cfac757d7d6f9f58c6b21a9df4325b3ca",
+   "size": 2045
+  },
+  "Animations/RocketPad/Arm.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/Arm.anim",
+   "sha": "4a99134af7af2d4ce8e4aa4dc307526b08f73338",
+   "size": 113642
+  },
+  "Animations/RocketPad/EmptyCargoLanding.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/EmptyCargoLanding.anim",
+   "sha": "86eb8bd3d559f11c77d3f6452e6319236f5851fa",
+   "size": 40630
+  },
+  "Animations/RocketPad/FullCargoLanding.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/FullCargoLanding.anim",
+   "sha": "8d7132f9ffd630350118efc283ffb540d41cb338",
+   "size": 59753
+  },
+  "Animations/RocketPad/GantryLoad.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/GantryLoad.anim",
+   "sha": "8c7c5fa0919023bfbba7947dbeb29606fe47b043",
+   "size": 83689
+  },
+  "Animations/RocketPad/GantryUnload.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/GantryUnload.anim",
+   "sha": "7753494dbc2bdcb360dcb11b4bff64386e3e3a6f",
+   "size": 83789
+  },
+  "Animations/RocketPad/IdleArm.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/IdleArm.anim",
+   "sha": "f7b2adfb8695a9b4afcb5ce0d88e64f8bd8f0687",
+   "size": 1295
+  },
+  "Animations/RocketPad/IdleGantry.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/IdleGantry.anim",
+   "sha": "ab7e197990057ba5df5afaafbb23fd4fe4d48170",
+   "size": 1298
+  },
+  "Animations/RocketPad/IdleRocket.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/IdleRocket.anim",
+   "sha": "1181c3b44f897f7a1177e401479d91a0881b06df",
+   "size": 29373
+  },
+  "Animations/RocketPad/ironinc-tradeplatform-arm.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/ironinc-tradeplatform-arm.controller",
+   "sha": "b59dfc5b31fe65b2044541ad7412a3bebf7dc0ca",
+   "size": 4403
+  },
+  "Animations/RocketPad/ironinc-tradeplatform-gantry.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/ironinc-tradeplatform-gantry.controller",
+   "sha": "a11c20ba1ab5c912180da82f93451adf268d8aa7",
+   "size": 6022
+  },
+  "Animations/RocketPad/ironinc-tradeplatform-rocket.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Animators/RocketPad/ironinc-tradeplatform-rocket.controller",
+   "sha": "9fba46e5186a2d13c2c67e96fa72ad0f333067d0",
+   "size": 6056
+  },
+  "Animations/Units/BomberDrone/Flying.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/BomberDrone/Flying.anim",
+   "sha": "111b8c700520b47e017c6f4e00762808253fb43b",
+   "size": 10971
+  },
+  "Animations/Units/BomberDrone/Idle.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/BomberDrone/Idle.anim",
+   "sha": "4ec52f3e469d1276d3c6e516319e63ef3047c766",
+   "size": 10967
+  },
+  "Animations/Units/BomberDrone/ironinc-bomberdrone.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/BomberDrone/ironinc-bomberdrone.controller",
+   "sha": "e2a299bdf03dbd17a032f491719262412fee5e3b",
+   "size": 2034
+  },
+  "Animations/Units/GatlingBot/GatlingBot 0.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/GatlingBot/GatlingBot 0.controller",
+   "sha": "3a7b3222259f30507a400604b561cf0dbb660e86",
+   "size": 2825
+  },
+  "Animations/Units/GatlingBot/GatlingBot0.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/GatlingBot/GatlingBot0.anim",
+   "sha": "15271fa7d75e35dab59aed5c7a33b067aca48bdc",
+   "size": 5282
+  },
+  "Animations/Units/SniperDrone/Idle.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/SniperDrone/Idle.anim",
+   "sha": "7733b18494f6ecd738ebffef552fb74875500ad0",
+   "size": 27670
+  },
+  "Animations/Units/SniperDrone/firing.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/SniperDrone/firing.anim",
+   "sha": "0b8fca602c68b0779110c5a8c52949f245accc26",
+   "size": 28983
+  },
+  "Animations/Units/SniperDrone/firing_idle.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/SniperDrone/firing_idle.anim",
+   "sha": "6a8779abbac351c0f8a20156f8b96efab35b355c",
+   "size": 24223
+  },
+  "Animations/Units/SniperDrone/flying.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/SniperDrone/flying.anim",
+   "sha": "ba6fae33ad98ac5d482973d91ea4120cc1267222",
+   "size": 28159
+  },
+  "Animations/Units/SniperDrone/ironinc-sniperdrone.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/SniperDrone/ironinc-sniperdrone.controller",
+   "sha": "d54b66fee063a42ed43ebe05de394579c56b2d35",
+   "size": 12160
+  },
+  "Animations/Units/Turrets/MG_Turret_1.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/Turrets/MG_Turret_1.anim",
+   "sha": "f4b578f36d9e169da7d161b3e327b82815bc6bb9",
+   "size": 4361
+  },
+  "Animations/Units/Turrets/MG_Turret_1.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/Turrets/MG_Turret_1.controller",
+   "sha": "a4bd7c6bdda7f12214cf89a93344d24f39e2d769",
+   "size": 2030
+  },
+  "Animations/Units/Turrets/MG_Turret_2.anim": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/Turrets/MG_Turret_2.anim",
+   "sha": "cde6ad4b8de8da22df37a1a37578dc33f2d9bb03",
+   "size": 13096
+  },
+  "Animations/Units/Turrets/MG_Turret_2.controller": {
+   "source": "game",
+   "path": "Assets/Graphics/Prefabs/Entities/Turrets/MG_Turret_2.controller",
+   "sha": "c15f1435c3e8b65d4321e08b9329ce9e1c5f2a37",
+   "size": 2032
+  },
+  "Branding/Source/bg-night-shore.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/Source/bg-night-shore.png",
+   "sha": "e40cf08137f8af33779792876b94a27f5a3588fc",
+   "size": 9963177
+  },
+  "Branding/Source/bg-snow-sunset.webp": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/Source/bg-snow-sunset.webp",
+   "sha": "6638fd206239e9db444459e0dbbdbda43af1b4fb",
+   "size": 295214
+  },
+  "Branding/Source/logo-new-2026-11-18.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/Source/logo-new-2026-11-18.png",
+   "sha": "57fb55bdb60eb7f0d6c0952392b9eca21c46a67e",
+   "size": 580369
+  },
+  "Branding/Source/logo-plaque-1280x720.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/Source/logo-plaque-1280x720.png",
+   "sha": "a641cd0e2421df505f23a813f8f68e3f0cc72b1e",
+   "size": 247851
+  },
+  "Branding/Steam/header_capsule.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/header_capsule.png",
+   "sha": "d85e9323697c707f939e6fdc84ea6b55912d5245",
+   "size": 457863
+  },
+  "Branding/Steam/header_capsule_demo.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/header_capsule_demo.png",
+   "sha": "79e70dca3347eac2671938cd0825015e8ca31704",
+   "size": 457576
+  },
+  "Branding/Steam/library_capsule.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/library_capsule.png",
+   "sha": "2226cad8f2ee00c0f3db8b59b8bf101cbe4e3eda",
+   "size": 623601
+  },
+  "Branding/Steam/library_header.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/library_header.png",
+   "sha": "db0f29129247e19897ecc983669b5294e49b7e9c",
+   "size": 502130
+  },
+  "Branding/Steam/library_header_demo.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/library_header_demo.png",
+   "sha": "cd5c0d2346a2fb6aa38aca1f34c947fca1777b75",
+   "size": 477835
+  },
+  "Branding/Steam/library_hero.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/library_hero.png",
+   "sha": "c524c70f9219f0d9553bdc322fb971da5bf3184c",
+   "size": 4049877
+  },
+  "Branding/Steam/library_logo.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/library_logo.png",
+   "sha": "2fb4b6d1b75aa7c9ca9d2618bd287d03ad88d9c0",
+   "size": 351846
+  },
+  "Branding/Steam/main_capsule.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/main_capsule.png",
+   "sha": "d28aec275491e4c1ff2f497eee55138feb4dc551",
+   "size": 908171
+  },
+  "Branding/Steam/small_capsule.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/small_capsule.png",
+   "sha": "af4a6d53afa184a3f964c420f3dfcab27a5f88c5",
+   "size": 119597
+  },
+  "Branding/Steam/small_capsule_demo.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/small_capsule_demo.png",
+   "sha": "ed94583c2507b119498716ec5ced65d0419618bf",
+   "size": 118831
+  },
+  "Branding/Steam/vertical_capsule.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Art/PNG/vertical_capsule.png",
+   "sha": "1e6143af3cdd7cbe6dc0086f25dd4474e67d03bc",
+   "size": 755968
+  },
+  "Icons/Achievements/ACH_ALL_SCIENCE.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_ALL_SCIENCE.png",
+   "sha": "26afdc2d9034b9f6f36cdd01247c71302e5ef807",
+   "size": 6635
+  },
+  "Icons/Achievements/ACH_ALL_SCIENCE_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_ALL_SCIENCE_locked.png",
+   "sha": "74fc57464eef1f150dc5325a0314a72ca71d736f",
+   "size": 6560
+  },
+  "Icons/Achievements/ACH_DELTA_STAR.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_DELTA_STAR.png",
+   "sha": "47582589808ab16208fe4a7a3e39c941d31a2022",
+   "size": 12096
+  },
+  "Icons/Achievements/ACH_DELTA_STAR_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_DELTA_STAR_locked.png",
+   "sha": "1b4c0cb9fffea9c338bacfc765821100b39ccfee",
+   "size": 9612
+  },
+  "Icons/Achievements/ACH_FIRST_RESEARCH.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_FIRST_RESEARCH.png",
+   "sha": "33b78b2b192fca763a1a26c70af9c8c50a4e622b",
+   "size": 10054
+  },
+  "Icons/Achievements/ACH_FIRST_RESEARCH_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_FIRST_RESEARCH_locked.png",
+   "sha": "f390eb29a994a32d054fa5e9dfe15faa9fd8f624",
+   "size": 8361
+  },
+  "Icons/Achievements/ACH_FIRST_ROCKET.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_FIRST_ROCKET.png",
+   "sha": "f9552e242d496191ed4365f6ad6e9d3ca98e255a",
+   "size": 7964
+  },
+  "Icons/Achievements/ACH_FIRST_ROCKET_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_FIRST_ROCKET_locked.png",
+   "sha": "d679301db1640c1f6cd0507669706b4da9f411b2",
+   "size": 6764
+  },
+  "Icons/Achievements/ACH_FLEET_10.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_FLEET_10.png",
+   "sha": "2857700531909bfa54353ea162e7e45c1ac08c16",
+   "size": 9542
+  },
+  "Icons/Achievements/ACH_FLEET_10_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_FLEET_10_locked.png",
+   "sha": "69054eec1c55071bb541d0b6f99dab72d7fc9e27",
+   "size": 7921
+  },
+  "Icons/Achievements/ACH_GRAND_TOUR.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_GRAND_TOUR.png",
+   "sha": "7497414d916e4f171cde005da051e5e36554518c",
+   "size": 12104
+  },
+  "Icons/Achievements/ACH_GRAND_TOUR_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_GRAND_TOUR_locked.png",
+   "sha": "96bb1361e28239059aad1502dd9258800735b6d4",
+   "size": 10903
+  },
+  "Icons/Achievements/ACH_KILLS_500.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_KILLS_500.png",
+   "sha": "4c5234796e09f7c552e54d1e725fed05e6a96da8",
+   "size": 16779
+  },
+  "Icons/Achievements/ACH_KILLS_500_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_KILLS_500_locked.png",
+   "sha": "778bd0b04765645f4eba4419e13f659344f58d7b",
+   "size": 13947
+  },
+  "Icons/Achievements/ACH_NUCLEAR.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_NUCLEAR.png",
+   "sha": "cc3373a78a0e723850d47da31b21ca94813bcf57",
+   "size": 19588
+  },
+  "Icons/Achievements/ACH_NUCLEAR_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_NUCLEAR_locked.png",
+   "sha": "3de6b4b32eec90c7dbe787889aa8feb583df1a7f",
+   "size": 16920
+  },
+  "Icons/Achievements/ACH_RESEARCH_25.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_RESEARCH_25.png",
+   "sha": "9867fe3a8d3a15f59e393aaf29a8738f61063768",
+   "size": 7468
+  },
+  "Icons/Achievements/ACH_RESEARCH_25_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_RESEARCH_25_locked.png",
+   "sha": "c4a0916b0c00af72a84ed5b1ee2e298d325c0954",
+   "size": 6257
+  },
+  "Icons/Achievements/ACH_SECOND_COLONY.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_SECOND_COLONY.png",
+   "sha": "3bab966422d93599c801d1ff9981d82f09f747f3",
+   "size": 8889
+  },
+  "Icons/Achievements/ACH_SECOND_COLONY_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_SECOND_COLONY_locked.png",
+   "sha": "006e0f2e78b4041e144d8af26e499daf2ff4b13e",
+   "size": 7530
+  },
+  "Icons/Achievements/ACH_TASKS_10.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_TASKS_10.png",
+   "sha": "23e7376b895dba5799b3449c3b95566cdd88ff4a",
+   "size": 7182
+  },
+  "Icons/Achievements/ACH_TASKS_10_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_TASKS_10_locked.png",
+   "sha": "7898ae41009ef378b92e1e7468c2e7af8285fa68",
+   "size": 6258
+  },
+  "Icons/Achievements/ACH_THE_ONE.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_THE_ONE.png",
+   "sha": "6d5c94463378fe26038c99938a9bd68fe234277a",
+   "size": 12349
+  },
+  "Icons/Achievements/ACH_THE_ONE_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_THE_ONE_locked.png",
+   "sha": "afa2f77d522fc09a3b59078fd287a65b4d7d2921",
+   "size": 10355
+  },
+  "Icons/Achievements/ACH_TUTORIAL.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_TUTORIAL.png",
+   "sha": "336b3f95b4fea2eef6ff3907c910bfaf6ae8ddf9",
+   "size": 14670
+  },
+  "Icons/Achievements/ACH_TUTORIAL_locked.png": {
+   "source": "game",
+   "path": "Steamworks/Achievements/icons-flat/ACH_TUTORIAL_locked.png",
+   "sha": "0ea1943055bcd625a6e34705b43ad0d6d3b251b4",
+   "size": 12333
+  },
+  "Icons/Buildings/AdvancedOil.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/AdvancedOil.png",
+   "sha": "b2c10831158f8213b69b75a47a3139fe1bb85c04",
+   "size": 4706
+  },
+  "Icons/Buildings/Alloy Bullets.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Alloy Bullets.png",
+   "sha": "39e0599d20f1d054ffc4bb776a56b94064ee4b58",
+   "size": 52491
+  },
+  "Icons/Buildings/Assembler T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Assembler T2.png",
+   "sha": "b7374f936edd4ee7199c0e47157ad2cc11a27de8",
+   "size": 91559
+  },
+  "Icons/Buildings/Assembler.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Assembler.png",
+   "sha": "eb0123cb5150119d04ed4b5ab6433ce13edb1a52",
+   "size": 94318
+  },
+  "Icons/Buildings/Barracks.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Barracks.png",
+   "sha": "4460a6add9c7bba924b542f266e5a6fd9db1ef17",
+   "size": 81697
+  },
+  "Icons/Buildings/Belt T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Belt T2.png",
+   "sha": "b3975415114730db3ad13662714282f29edfdbd4",
+   "size": 55989
+  },
+  "Icons/Buildings/Belt.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Belt.png",
+   "sha": "3c37275a84d14f677202f4864ea66ff98da56864",
+   "size": 52009
+  },
+  "Icons/Buildings/Blast Furnace.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Blast Furnace.png",
+   "sha": "26ae424fc88a7e4150cca235fd9fb8533afa9d38",
+   "size": 91054
+  },
+  "Icons/Buildings/Boiler.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Boiler.png",
+   "sha": "fced39fb12ca4b44732e21d917e8721484241983",
+   "size": 84408
+  },
+  "Icons/Buildings/Capacitor Bank.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Capacitor Bank.png",
+   "sha": "ccf4adafc57349a2d9b3569d73337370a06078d9",
+   "size": 74543
+  },
+  "Icons/Buildings/Caster.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Caster.png",
+   "sha": "2e53aeaddd5fbfa43e21260edfd80c2dea86bc44",
+   "size": 79693
+  },
+  "Icons/Buildings/Chest.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Chest.png",
+   "sha": "c6810ac4fd547240911c123bd48d35314a270924",
+   "size": 64836
+  },
+  "Icons/Buildings/Combustion Generator.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Combustion Generator.png",
+   "sha": "3b1eb189f8e3cbb97dbd64e3d3fed27dd8013601",
+   "size": 72579
+  },
+  "Icons/Buildings/Construction Hub.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Construction Hub.png",
+   "sha": "f68617a17b7a427f927883f9f95a8cdb45c52770",
+   "size": 82622
+  },
+  "Icons/Buildings/Constructor T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Constructor T2.png",
+   "sha": "5a86103cd459e078ef27db3060d430e5d56c8936",
+   "size": 76908
+  },
+  "Icons/Buildings/Constructor.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Constructor.png",
+   "sha": "2dcd4fcf711b57eaef398fd6d48187de600334e6",
+   "size": 78501
+  },
+  "Icons/Buildings/Crystal Capacitor.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Crystal Capacitor.png",
+   "sha": "bfce29d890ad9267bc4177789ca48113b5ddafbd",
+   "size": 67716
+  },
+  "Icons/Buildings/DeployerShip.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/DeployerShip.png",
+   "sha": "a628ddedc6056b91955903d4fc72c23817479198",
+   "size": 74430
+  },
+  "Icons/Buildings/Electric Furnace.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Electric Furnace.png",
+   "sha": "48f56f1c99300dc6250d812d3db994a6957ff450",
+   "size": 82185
+  },
+  "Icons/Buildings/Elevated Belt T1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevated Belt T1.png",
+   "sha": "20a0ee8702f69007b068111ee33342026d753672",
+   "size": 54231
+  },
+  "Icons/Buildings/Elevated Belt T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevated Belt T2.png",
+   "sha": "762fa3eeaa265f8cdd7bc407835a0d78bc9738c4",
+   "size": 67523
+  },
+  "Icons/Buildings/Elevated Pipe.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevated Pipe.png",
+   "sha": "f934544e525df733a838faa55e45941810439097",
+   "size": 62523
+  },
+  "Icons/Buildings/Elevated Pump.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevated Pump.png",
+   "sha": "edd0e2a2c1f3e2345ded41efb693cf340f090b9e",
+   "size": 51881
+  },
+  "Icons/Buildings/Elevated Splitter Belt.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevated Splitter Belt.png",
+   "sha": "ae9dc43506630ac29aaf176be40ba3f278fe0300",
+   "size": 76247
+  },
+  "Icons/Buildings/Elevated Splitter T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevated Splitter T2.png",
+   "sha": "ee2093a9de8c5c338d394b9b955a726dc80101cc",
+   "size": 75660
+  },
+  "Icons/Buildings/Elevator T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevator T2.png",
+   "sha": "502470efdd7fa4987b445f769947e11aa351eddd",
+   "size": 56945
+  },
+  "Icons/Buildings/Elevator.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Elevator.png",
+   "sha": "a12a2de6cfc4acdead734b3cc880155b39429d30",
+   "size": 58368
+  },
+  "Icons/Buildings/Feeder T1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Feeder T1.png",
+   "sha": "bfd3c2d7619bfa13ec0e3d301f2a0d423756dea7",
+   "size": 78260
+  },
+  "Icons/Buildings/Feeder T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Feeder T2.png",
+   "sha": "cd6603199ea6f672ae040cc2240dc1aea3f5c3e6",
+   "size": 77943
+  },
+  "Icons/Buildings/Flamethrower.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Flamethrower.png",
+   "sha": "34bdf34d8ce64bb849d972874b5c98a2a5258140",
+   "size": 64493
+  },
+  "Icons/Buildings/Fluid Elevator.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Fluid Elevator.png",
+   "sha": "f3e77207faa6eb5088a3863e2f472b83ef555b6f",
+   "size": 58213
+  },
+  "Icons/Buildings/Fluid Hopper.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Fluid Hopper.png",
+   "sha": "282a22e88b5d3a213b8f6db7e87aa081a3963e7b",
+   "size": 67420
+  },
+  "Icons/Buildings/Fluid Tank.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Fluid Tank.png",
+   "sha": "cf326724a4d9c54a29a5cd1299ade2be3ea1c48b",
+   "size": 70449
+  },
+  "Icons/Buildings/Foundry.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Foundry.png",
+   "sha": "52023405cabfd69c7168fe7970f45cec8daa89bc",
+   "size": 90125
+  },
+  "Icons/Buildings/Foundry1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Foundry1.png",
+   "sha": "ab8181b67e2689a38a834725bda9cf1ec938f61d",
+   "size": 84437
+  },
+  "Icons/Buildings/Furnace.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Furnace.png",
+   "sha": "b572d107d99b7d34e2dc70b86b031e27a3cfa14f",
+   "size": 71186
+  },
+  "Icons/Buildings/Fusion Reactor.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Fusion Reactor.png",
+   "sha": "670ea609df411b6a5e5cf0f0a1c75f73317b7d26",
+   "size": 82086
+  },
+  "Icons/Buildings/Gas Collector.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Gas Collector.png",
+   "sha": "1f8ab67ad6744aacf597753c90a40a59eec720da",
+   "size": 67157
+  },
+  "Icons/Buildings/Hopper.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Hopper.png",
+   "sha": "202ad18570de549314a46d67471aee5bb56894aa",
+   "size": 54585
+  },
+  "Icons/Buildings/Iron Bullets.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Iron Bullets.png",
+   "sha": "150e2c1853d667d943b19246081944d779bce2a1",
+   "size": 49757
+  },
+  "Icons/Buildings/Lab I.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Lab I.png",
+   "sha": "027641e794687bc69e08aad2438a4220fb67b09b",
+   "size": 77801
+  },
+  "Icons/Buildings/Launchpad.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Launchpad.png",
+   "sha": "0b4f2b7791dccd87a6aae07458b5fcb9588d8ca6",
+   "size": 59738
+  },
+  "Icons/Buildings/Loader.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Loader.png",
+   "sha": "8d80ddbaac702dc63e1e714020bc21073710c848",
+   "size": 51396
+  },
+  "Icons/Buildings/MG Turret.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/MG Turret.png",
+   "sha": "97bb74fecef60ae083ccb89079826d01e011c1a8",
+   "size": 56987
+  },
+  "Icons/Buildings/Matter Creator.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Matter Creator.png",
+   "sha": "0c156c079039709b39b04a6e821343d036a3385c",
+   "size": 78160
+  },
+  "Icons/Buildings/Oil Plant.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Oil Plant.png",
+   "sha": "fc3e967c3d52389fc8d24411fdf1d320674942c1",
+   "size": 77504
+  },
+  "Icons/Buildings/Oil Ship.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Oil Ship.png",
+   "sha": "481baa7334da85438021ba9787fa61f4c7c77df4",
+   "size": 69108
+  },
+  "Icons/Buildings/OrbitalCannon.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/OrbitalCannon.png",
+   "sha": "580975a463b192819357541bb4ad869b4ea6ccd8",
+   "size": 64675
+  },
+  "Icons/Buildings/Pipe.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Pipe.png",
+   "sha": "0c5af9f74ed4beed4d71f34d3eb52fe98e4eb344",
+   "size": 54375
+  },
+  "Icons/Buildings/Planetary Laser.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Planetary Laser.png",
+   "sha": "779ac64f11be114a897412ae51babfdeba3d780b",
+   "size": 82030
+  },
+  "Icons/Buildings/Planetary Thruster.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Planetary Thruster.png",
+   "sha": "28e206f7103cf15e2b7eea023b9a5a485aacfb39",
+   "size": 84952
+  },
+  "Icons/Buildings/Polymer Plant.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Polymer Plant.png",
+   "sha": "0dd4e362ddb7c886fa0910938a00a09a6279cf45",
+   "size": 64987
+  },
+  "Icons/Buildings/Power Pole.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Power Pole.png",
+   "sha": "414b58d22e6b55a6a6759cdc9ab7b9392fe6d38a",
+   "size": 24824
+  },
+  "Icons/Buildings/Pump.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Pump.png",
+   "sha": "e8d1d3cd328c0fed391e025db647429836298c8d",
+   "size": 68150
+  },
+  "Icons/Buildings/Reactor.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Reactor.png",
+   "sha": "ac4b8123abdfc9f27e0e29369f74e7f5e9e4495b",
+   "size": 77376
+  },
+  "Icons/Buildings/Repairer.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Repairer.png",
+   "sha": "615a1c975d8b77f69f755f2ec94299df829b8041",
+   "size": 56010
+  },
+  "Icons/Buildings/Research Reactor.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Research Reactor.png",
+   "sha": "c1886b97bd55e95c9b0038d46c34f083e95b30e4",
+   "size": 75754
+  },
+  "Icons/Buildings/Robot Hub.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Robot Hub.png",
+   "sha": "ad91f6dbc4a0082e32402dd9ef8909467cbe03c0",
+   "size": 69104
+  },
+  "Icons/Buildings/Scaffold.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Scaffold.png",
+   "sha": "899ba9ad98310361ddd7088221c9c57120746027",
+   "size": 44212
+  },
+  "Icons/Buildings/Science Pack I.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Science Pack I.png",
+   "sha": "82deb395483ae9c5bdf68d854c961641fc8dd0a7",
+   "size": 36799
+  },
+  "Icons/Buildings/Science Pack II.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Science Pack II.png",
+   "sha": "97886176e7cf18f3b431f97a304c93a212a947e5",
+   "size": 41651
+  },
+  "Icons/Buildings/Screws.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Screws.png",
+   "sha": "e231f78eff1473d811ee7d09185870bcc4b0ff92",
+   "size": 57783
+  },
+  "Icons/Buildings/Shipyard.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Shipyard.png",
+   "sha": "5792c8a11495222f2d97f4ee38ca26fb3e4befdc",
+   "size": 79982
+  },
+  "Icons/Buildings/Silica Forge.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Silica Forge.png",
+   "sha": "31e5265af254db33f290b455c54a0c08df93ab1b",
+   "size": 83895
+  },
+  "Icons/Buildings/Small Drill.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Small Drill.png",
+   "sha": "3f59325fdf4056ec0d20400fe3d84be0255e9b21",
+   "size": 70591
+  },
+  "Icons/Buildings/SmallSteamShip.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/SmallSteamShip.png",
+   "sha": "7de965b5a8482037e6dd878f612825df004eae28",
+   "size": 73256
+  },
+  "Icons/Buildings/Solar Panel.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Solar Panel.png",
+   "sha": "d98db8cc47d85f424895e88687ec33c8d543a9a6",
+   "size": 72674
+  },
+  "Icons/Buildings/Splitter T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Splitter T2.png",
+   "sha": "1e2fcc91882f764bbede4f0191c9d0e503b9695d",
+   "size": 77620
+  },
+  "Icons/Buildings/Splitter.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Splitter.png",
+   "sha": "14e32972571eb94bf30979e948f4771ed709b30d",
+   "size": 76434
+  },
+  "Icons/Buildings/Steam Condenser.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Steam Condenser.png",
+   "sha": "e274a637f2a1de00b4522775b4238f534ddbf257",
+   "size": 79879
+  },
+  "Icons/Buildings/Steam Engine.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Steam Engine.png",
+   "sha": "9178125f88125506c43c8f51d6cb1fdd5ae6b005",
+   "size": 68798
+  },
+  "Icons/Buildings/Steel.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Steel.png",
+   "sha": "203a36fbffac5bea8e14debfb960963213b4debe",
+   "size": 43939
+  },
+  "Icons/Buildings/Substation.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Substation.png",
+   "sha": "8b7f838ce9d0786a7807dab1113873f2a3804f55",
+   "size": 76275
+  },
+  "Icons/Buildings/Tesla Coil.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Tesla Coil.png",
+   "sha": "ae82271af583a23d02c98531438e0daed91c688f",
+   "size": 59686
+  },
+  "Icons/Buildings/Track Station.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Track Station.png",
+   "sha": "672f5faf8b1b1c4f07d7da99aa1f995a6313724b",
+   "size": 73081
+  },
+  "Icons/Buildings/TrackPillar.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/TrackPillar.png",
+   "sha": "7614e6977f476905da507631934efb04aea8bc0e",
+   "size": 38869
+  },
+  "Icons/Buildings/Tungsten Bullets.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Tungsten Bullets.png",
+   "sha": "2bbed52c2e322828b3214cec7e02db266eee5cce",
+   "size": 54369
+  },
+  "Icons/Buildings/Underground Belt T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Underground Belt T2.png",
+   "sha": "33cb5d14c00f4442f69418a5e9ee5371fcbfcd61",
+   "size": 55664
+  },
+  "Icons/Buildings/Underground Belt.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Underground Belt.png",
+   "sha": "ff1baecba05ea6f7ba7c930f88d200fdaa9cbe65",
+   "size": 56197
+  },
+  "Icons/Buildings/Underground Pipe.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Underground Pipe.png",
+   "sha": "b35b8da1eee6fbabca7757aa50953c52867f1c56",
+   "size": 57613
+  },
+  "Icons/Buildings/Unfeeder T1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Unfeeder T1.png",
+   "sha": "e4db483cfc274f8f51ffee9cb2e8a02c3128ad13",
+   "size": 76904
+  },
+  "Icons/Buildings/Unfeeder T2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Unfeeder T2.png",
+   "sha": "cb4c0c2e74ec63f855a0f33bf290d82c92c29612",
+   "size": 77721
+  },
+  "Icons/Buildings/Unloader.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Unloader.png",
+   "sha": "f708e940092f4093f72c8db03fe8dba7bfbfe05e",
+   "size": 56452
+  },
+  "Icons/Buildings/Waste Tower.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Waste Tower.png",
+   "sha": "23c13ab714cd2dfeead755bec9c9649a452e64ff",
+   "size": 39931
+  },
+  "Icons/Buildings/Wind Turbine.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/Wind Turbine.png",
+   "sha": "1580c4dda2364d2dbcbd3dc34dca865b8f261c4d",
+   "size": 44193
+  },
+  "Icons/Buildings/World Laser.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewBuildings/World Laser.png",
+   "sha": "1e54f635d45f66b9f3f6d3e387779aacac33260a",
+   "size": 101149
+  },
+  "Icons/Fluids/AcidIcon.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/AcidIcon.png",
+   "sha": "7476fe9aebe3b819016bf9ec4165a947158f1048",
+   "size": 4467
+  },
+  "Icons/Fluids/AlloyLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/AlloyLiquid.png",
+   "sha": "658c84ae88d386c6e6d199da66b6f39722ff2f34",
+   "size": 3030
+  },
+  "Icons/Fluids/ArgonGas.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/ArgonGas.png",
+   "sha": "72acaed24159d4bfb8316695e797b9d34acf5e8c",
+   "size": 3306
+  },
+  "Icons/Fluids/ArgonLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/ArgonLiquid.png",
+   "sha": "0e032c2771d7494b5193270d494a9d5191788287",
+   "size": 5154
+  },
+  "Icons/Fluids/CopperLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/CopperLiquid.png",
+   "sha": "36358bb1e82bd8ea462a4ff73543777a3045272c",
+   "size": 3118
+  },
+  "Icons/Fluids/CrudeOil.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/CrudeOil.png",
+   "sha": "804759d2b3ea6ff4a061d3eda663873d214dae32",
+   "size": 2305
+  },
+  "Icons/Fluids/HeavyAlloyLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/HeavyAlloyLiquid.png",
+   "sha": "b02e5a72cb599a7b1e4dcd0850fc22092732d3ea",
+   "size": 3309
+  },
+  "Icons/Fluids/HydrogenGas.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/HydrogenGas.png",
+   "sha": "49acea170cbb3338684d67109bd3aacd76d66ff5",
+   "size": 3476
+  },
+  "Icons/Fluids/HydrogenLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/HydrogenLiquid.png",
+   "sha": "40b582c9c401417d079ed83b739608314650ccd8",
+   "size": 5444
+  },
+  "Icons/Fluids/IronLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/IronLiquid.png",
+   "sha": "64abf2b2d613c17722f9bd63621dc5f0a1fded6b",
+   "size": 3254
+  },
+  "Icons/Fluids/LiquidUranium.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/LiquidUranium.png",
+   "sha": "2d259133f98336392bf5e6c3435bd749e3e15192",
+   "size": 3436
+  },
+  "Icons/Fluids/Naphtha.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/Naphtha.png",
+   "sha": "3166dd89cce27eb5caa0747e19410d27a5be5d88",
+   "size": 3511
+  },
+  "Icons/Fluids/NaturalGas.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/NaturalGas.png",
+   "sha": "4a1b4a0c3337ab9b5bd12081b687f3b396476a7e",
+   "size": 3241
+  },
+  "Icons/Fluids/OxygenGas.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/OxygenGas.png",
+   "sha": "529f06adee0575059668e9720af74376095a794d",
+   "size": 3035
+  },
+  "Icons/Fluids/OxygenLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/OxygenLiquid.png",
+   "sha": "edc254933553b4d3a83b4f19bc67103384fd53a2",
+   "size": 4974
+  },
+  "Icons/Fluids/Petroleum.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/Petroleum.png",
+   "sha": "2434035e92a10e9aaf1b26a49170346b471b02f1",
+   "size": 2434
+  },
+  "Icons/Fluids/RocketFuel.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/RocketFuel.png",
+   "sha": "3964070aae6908e54577a7613fda545458c3b0bc",
+   "size": 2447
+  },
+  "Icons/Fluids/SteamGas.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/SteamGas.png",
+   "sha": "f31b0ee7e01723e575c4afb2b69de40791affe53",
+   "size": 2969
+  },
+  "Icons/Fluids/SteelLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/SteelLiquid.png",
+   "sha": "6cf745d824b7ca9b03c1c78bddcf90420b6434c3",
+   "size": 2649
+  },
+  "Icons/Fluids/TungstenLiquid.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/TungstenLiquid.png",
+   "sha": "ddeb4c6ee898e3eb7eb7758e164ad4f24cac9f77",
+   "size": 2796
+  },
+  "Icons/Fluids/Water.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/Fluids/Water.png",
+   "sha": "2028fe740a52a297fb4cc8b634bf8c65da5d74b4",
+   "size": 2393
+  },
+  "Icons/Items/Active Alloy.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Active Alloy.png",
+   "sha": "8b150a72c0620e6dd218fdd87d3dbc7d644eb220",
+   "size": 60138
+  },
+  "Icons/Items/Advanced Rocket Part 1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Advanced Rocket Part 1.png",
+   "sha": "4f3a669617c92a649880d78517f26a2fb86fd2df",
+   "size": 75610
+  },
+  "Icons/Items/Alloy.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Alloy.png",
+   "sha": "207e7c34eb44f933e561e4407cda0cf6a2f9060c",
+   "size": 28356
+  },
+  "Icons/Items/Bearings.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Bearings.png",
+   "sha": "c2f0e52a47bb86742bd2d3962073ebfdd5759d3b",
+   "size": 53062
+  },
+  "Icons/Items/Circuit.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Circuit.png",
+   "sha": "55c70db12b0597dbfd836df946036404a5981f67",
+   "size": 45531
+  },
+  "Icons/Items/Copper Coil.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Copper Coil.png",
+   "sha": "28397d909b5b958a002686e4aefda2e1768465a7",
+   "size": 70305
+  },
+  "Icons/Items/Copper Ingot.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Copper Ingot.png",
+   "sha": "f43e0d33eb6f03718815956e0b8488f2b16a5038",
+   "size": 32718
+  },
+  "Icons/Items/Copper Plate.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Copper Plate.png",
+   "sha": "f5e94a8b799b436f4855a9d063e657789349f901",
+   "size": 27496
+  },
+  "Icons/Items/Copper Wire.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Copper Wire.png",
+   "sha": "e7cac22812af49dd9706c9c4afce687a6732c552",
+   "size": 47004
+  },
+  "Icons/Items/Crystal Fiber.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Crystal Fiber.png",
+   "sha": "5f1557c4b8906f707bc258c0d1d592208dc9c44c",
+   "size": 49535
+  },
+  "Icons/Items/Crystal.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Crystal.png",
+   "sha": "1869f4f02520a7a3af81bb5aa59f066065716459",
+   "size": 18071
+  },
+  "Icons/Items/Depleted Uranium.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Depleted Uranium.png",
+   "sha": "81884ecc1f4efad6ebb1f1b33daec20a5a60b824",
+   "size": 21864
+  },
+  "Icons/Items/EMC.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/EMC.png",
+   "sha": "19014f3b4c523e65469e120aa11d90cc4d628755",
+   "size": 49381
+  },
+  "Icons/Items/Electromagnet.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Electromagnet.png",
+   "sha": "6dd68c177fda99c24e7a9174b3038f9c9399f171",
+   "size": 73542
+  },
+  "Icons/Items/Engine.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Engine.png",
+   "sha": "ef6b0ae45e53d48dcd7fe3f731a2e5347ba5fe5c",
+   "size": 75525
+  },
+  "Icons/Items/Enriched Uranium.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Enriched Uranium.png",
+   "sha": "6be8a4e275774ff9c9cd49163d1a7d9454d77f20",
+   "size": 30709
+  },
+  "Icons/Items/Explosives.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Explosives.png",
+   "sha": "72a630c408db95824c490a32f5c4f5a87d545087",
+   "size": 72945
+  },
+  "Icons/Items/Frigate.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Frigate.png",
+   "sha": "8e695b4535840e41e0686a50ed7e2f60f97ba8fd",
+   "size": 61038
+  },
+  "Icons/Items/Fusion Cell.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Fusion Cell.png",
+   "sha": "74b72c7d95a97725c9c62698dd22426833a5e5aa",
+   "size": 50928
+  },
+  "Icons/Items/Future Science.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Future Science.png",
+   "sha": "129234f3b6ffded9a7846b41847118f6f191b8b9",
+   "size": 1132593
+  },
+  "Icons/Items/GatlingBot.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/GatlingBot.png",
+   "sha": "a6ed491131e91d4232c9101582483b35143811b7",
+   "size": 50919
+  },
+  "Icons/Items/Gears.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Gears.png",
+   "sha": "c225f72f1fea51df907b101a9f94a6c0d5874a1a",
+   "size": 36264
+  },
+  "Icons/Items/Heavy Alloy.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Heavy Alloy.png",
+   "sha": "5559a5457f86093a4f4d2815f92dc74939cc68b3",
+   "size": 35547
+  },
+  "Icons/Items/Heavy Frame.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Heavy Frame.png",
+   "sha": "b83937d215f7f0d02be0f5f85d65a9cded21ad9b",
+   "size": 56791
+  },
+  "Icons/Items/Incendiary Shell.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Incendiary Shell.png",
+   "sha": "f71b639fbb5a810f265cd18cd4cc527cc734bfb3",
+   "size": 74182
+  },
+  "Icons/Items/Iron Ingot.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Iron Ingot.png",
+   "sha": "9500f7f675b4883db6a61e2c6a5f48e1543b813d",
+   "size": 25233
+  },
+  "Icons/Items/Iron Plate.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Iron Plate.png",
+   "sha": "a74af329ace5ca8301492cb80dc7fbaf7017f068",
+   "size": 26137
+  },
+  "Icons/Items/Iron Rod.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Iron Rod.png",
+   "sha": "ebc50d3face17dc54b406c7ffe9fd795eee56a2e",
+   "size": 56963
+  },
+  "Icons/Items/Laser Drone.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Laser Drone.png",
+   "sha": "59a3efb20476aa01852159005d52f6a2d0aa8e3a",
+   "size": 59578
+  },
+  "Icons/Items/Logi Bot.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Logi Bot.png",
+   "sha": "1ae35222478f3187c3999d68c77633c40244214d",
+   "size": 65515
+  },
+  "Icons/Items/Magnet.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Magnet.png",
+   "sha": "79ebbf6266d21a0f910e14ec30d30643a1945339",
+   "size": 29528
+  },
+  "Icons/Items/Motor.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Motor.png",
+   "sha": "79f56a2a651c35f8bdeeb91b3b9af7100a37b8b4",
+   "size": 57043
+  },
+  "Icons/Items/OilDeployer.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/OilDeployer.png",
+   "sha": "47961423d6304d4a3cc8992e7d5e995d4ed403d7",
+   "size": 74940
+  },
+  "Icons/Items/OilProbe.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/OilProbe.png",
+   "sha": "4d39f232b6ebb5209cdd588271f00e17539fb873",
+   "size": 48529
+  },
+  "Icons/Items/Plastic.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Plastic.png",
+   "sha": "97cb6c8f0339f08ad9a9df689dbcb57bcd2b60bf",
+   "size": 36478
+  },
+  "Icons/Items/Polymer.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Polymer.png",
+   "sha": "b3dbdebc62eb6a01f7edf0bf2237f8bc386155cd",
+   "size": 46785
+  },
+  "Icons/Items/PurpleScience.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/PurpleScience.png",
+   "sha": "f436a5ce943aa6b0ecbc36bc4e7ca0e39a0149a3",
+   "size": 41729
+  },
+  "Icons/Items/Red Science.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Red Science.png",
+   "sha": "eedaa47b344ee532c5a02f3108f9b31096faacba",
+   "size": 39123
+  },
+  "Icons/Items/RobotPart.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/RobotPart.png",
+   "sha": "337be68a020298ba3aec9137f409c611b103f3ee",
+   "size": 66423
+  },
+  "Icons/Items/Rocket Part.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Rocket Part.png",
+   "sha": "3fe428c2c0c2307dac84ed6983575ee37f1a4ccf",
+   "size": 88906
+  },
+  "Icons/Items/Rocket Repair Kit.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Rocket Repair Kit.png",
+   "sha": "354e49b1220a0f407bebbe11845172cf47354c07",
+   "size": 61169
+  },
+  "Icons/Items/Sludge.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Sludge.png",
+   "sha": "5705f7c44ac770809889404195229bf9653b5d84",
+   "size": 56638
+  },
+  "Icons/Items/SteamProbe.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/SteamProbe.png",
+   "sha": "40ed06d4da657cf358ed723f621f995defe307a1",
+   "size": 54071
+  },
+  "Icons/Items/Sulfur.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Sulfur.png",
+   "sha": "c40b8f58694c642230cbfbc3d227fbcddf9badb9",
+   "size": 34824
+  },
+  "Icons/Items/Tank Ammo.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Tank Ammo.png",
+   "sha": "d5c332e5998d980db6b6d67debe6962216ff70dd",
+   "size": 61786
+  },
+  "Icons/Items/Tank Part.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Tank Part.png",
+   "sha": "a6613ca64c76580b3008b58e3bdcd84efa14c2ff",
+   "size": 50581
+  },
+  "Icons/Items/Tank.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Tank.png",
+   "sha": "60fb061ad1484512d1bc293bba971ff532b0bcb1",
+   "size": 69511
+  },
+  "Icons/Items/Tungsten Ingot.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Tungsten Ingot.png",
+   "sha": "dfe2a1248b71ca921e64a7c804b36cbafc8ac3f1",
+   "size": 35831
+  },
+  "Icons/Items/Uranium Fuel Cell.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Uranium Fuel Cell.png",
+   "sha": "63085f71789484263fd880fcc6784da69d3af59d",
+   "size": 63156
+  },
+  "Icons/Items/Uranium Ingot.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Uranium Ingot.png",
+   "sha": "ac8d85da6b14abcd5275a5a91b9ad6a4a72764a6",
+   "size": 27628
+  },
+  "Icons/Items/Wolframite.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Wolframite.png",
+   "sha": "c49e88cb26c24f7da2699ea1273247027ee0b351",
+   "size": 45040
+  },
+  "Icons/Items/Yellow Science.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/NewItems/Yellow Science.png",
+   "sha": "8e6ddfe5fc60114d086307d8c54163dc1bc5c1b2",
+   "size": 43170
+  },
+  "Icons/Ships/Battleship Item.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Battleship Item.png",
+   "sha": "a766ddb6f7a5029dcbaa690f24bdc31ae11658f7",
+   "size": 893145
+  },
+  "Icons/Ships/Battleship.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Battleship.png",
+   "sha": "e9fdf663864ce8bf0cd28517eae90fed56649dc3",
+   "size": 1822
+  },
+  "Icons/Ships/Bomber.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Bomber.png",
+   "sha": "f7f78614a7e054ebbda86279cf0afecac6f9499a",
+   "size": 1414
+  },
+  "Icons/Ships/Carrier Item.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Carrier Item.png",
+   "sha": "4351852e391fe688eae8c8fe92afaf818d2ae8a3",
+   "size": 1037980
+  },
+  "Icons/Ships/Carrier.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Carrier.png",
+   "sha": "abd8be40a88ca5176687ec202d7c38db6a1f272c",
+   "size": 1297
+  },
+  "Icons/Ships/Cruiser Item.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Cruiser Item.png",
+   "sha": "5bfeea457f0b37628bc59ca88c9bcabf21084f92",
+   "size": 767510
+  },
+  "Icons/Ships/Cruiser.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Cruiser.png",
+   "sha": "742ca374715bad829ac3548942829188603f0d08",
+   "size": 1939
+  },
+  "Icons/Ships/Deployer.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Deployer.png",
+   "sha": "b701ea3c428b3d460b4433bbe00ce40a0977c0dc",
+   "size": 1112
+  },
+  "Icons/Ships/Destroyer Item.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Destroyer Item.png",
+   "sha": "09fd7c1f38e1358d3cc99e621dcae18afe851fad",
+   "size": 772770
+  },
+  "Icons/Ships/Destroyer.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Destroyer.png",
+   "sha": "c8cd7638acb79d3c2285854ef1a5cb11fef8f5fd",
+   "size": 1972
+  },
+  "Icons/Ships/Fighter Item.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Fighter Item.png",
+   "sha": "6c318d09cf5e2468665acb1a3e21f8895a854b98",
+   "size": 845774
+  },
+  "Icons/Ships/Fighter.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Fighter.png",
+   "sha": "e631d9c861f4fb091989d4677ecb7b58fe249841",
+   "size": 1213
+  },
+  "Icons/Ships/Frigate Item.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Frigate Item.png",
+   "sha": "a14460cc6ffbdea7aee2823bfa571697f3a079f0",
+   "size": 867510
+  },
+  "Icons/Ships/Frigate.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Frigate.png",
+   "sha": "6a4091d3ce0369a5a738cdbe694e27ed4eeef14f",
+   "size": 1528
+  },
+  "Icons/Ships/Logistics.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Logistics.png",
+   "sha": "46dacb8036fd0fb085c4c9427641786303dc4b39",
+   "size": 1897
+  },
+  "Icons/Ships/Probe.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Sprites/Icons/ShipIcons/Probe.png",
+   "sha": "48a1be9c547670dd1b7eeaa0453d36567d6f32c0",
+   "size": 1456
+  },
+  "Icons/Space/Motherships/BastionAlloy.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/Motherships/BastionAlloy.png",
+   "sha": "d1d12e18b91e9a1cf1a92fb3ebe0dcc984fdb6e6",
+   "size": 2607335
+  },
+  "Icons/Space/Motherships/BastionCeramic.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/Motherships/BastionCeramic.png",
+   "sha": "0c108345f4b42f989f87915fa34dc1b05e08d55a",
+   "size": 2700868
+  },
+  "Icons/Space/Motherships/BastionFoundry.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/Motherships/BastionFoundry.png",
+   "sha": "5122c5fdd949555b59c93c41348e7aaeb6512f1c",
+   "size": 2972756
+  },
+  "Icons/Space/Sectors/Allied.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SectorIcons/Allied.png",
+   "sha": "f8dc45089b74c30b2993ea0982b5db73a07ecf47",
+   "size": 10279
+  },
+  "Icons/Space/Sectors/Hostile.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SectorIcons/Hostile.png",
+   "sha": "318f2bd2e3793ab86de078970141ae4dccc4b955",
+   "size": 10810
+  },
+  "Icons/Space/Sectors/Neutral.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SectorIcons/Neutral.png",
+   "sha": "65a1d634c2ac0a30ca81d6a4200ba0de0ed6b21f",
+   "size": 10605
+  },
+  "Icons/Space/Sectors/PlanetRing.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SectorIcons/PlanetRing.png",
+   "sha": "5818234f34ee7fd91a453810d980ffc53cf31fd9",
+   "size": 4791
+  },
+  "Icons/Space/Sectors/Unknown.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SectorIcons/Unknown.png",
+   "sha": "2007c93701823135ac7418d79245d5feb01c9fd6",
+   "size": 11575
+  },
+  "Icons/Space/Sectors/Warning.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SectorIcons/Warning.png",
+   "sha": "22e56696483330bf6f9a42a105814dd7c6e32b52",
+   "size": 10497
+  },
+  "Icons/Space/Stars/BlueGiant.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SystemIcons/BlueGiant.png",
+   "sha": "4b6d2d1772a93f60a2f37e372fb0d22b500646f4",
+   "size": 1879417
+  },
+  "Icons/Space/Stars/MainSequence.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SystemIcons/MainSequence.png",
+   "sha": "535ef1ba2b2c6137fb0f1a8d7f6ac089e2714b8c",
+   "size": 1731146
+  },
+  "Icons/Space/Stars/Neutron.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SystemIcons/Neutron.png",
+   "sha": "fff7861dfd75760c09b1a0df801cab37ac0d5cbe",
+   "size": 887173
+  },
+  "Icons/Space/Stars/Planet.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SystemIcons/Planet.png",
+   "sha": "9f977a4320cfbf8738e728116ecd7ea67462427e",
+   "size": 2040250
+  },
+  "Icons/Space/Stars/RedGiant.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SystemIcons/RedGiant.png",
+   "sha": "d8d9146fd34b372c8c151422ff658f3b22b67786",
+   "size": 1806749
+  },
+  "Icons/Space/Stars/WhiteDwarf.png": {
+   "source": "game",
+   "path": "Assets/Resources/Space/SystemIcons/WhiteDwarf.png",
+   "sha": "42635030179a9c7a0cb91724c15c7d0c40b769c1",
+   "size": 1223629
+  },
+  "Models/Buildings/Alloy_Furnace.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Alloy_Furnace.blend",
+   "sha": "9f547b58d7d735ac1808cf1802a142f3ecff8446",
+   "size": 2807192
+  },
+  "Models/Buildings/Arrow.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Arrow.blend",
+   "sha": "33c90d20a5ef93c39b6debd3c2b0b490a75f9d88",
+   "size": 859396
+  },
+  "Models/Buildings/CapacitorBank.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/CapacitorBank.blend",
+   "sha": "a22a12e4aafeb6c64948ae0c13cd285b8d8cecc6",
+   "size": 110042
+  },
+  "Models/Buildings/CrystalCapacitor.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/CrystalCapacitor.blend",
+   "sha": "db138174a1fbec4f6ce9d2a3a07ae7f03673bbbe",
+   "size": 112305
+  },
+  "Models/Buildings/CrystalDischarger.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/CrystalDischarger.blend",
+   "sha": "119cee631859697d702b268b1bd18db98b22c14b",
+   "size": 1934790
+  },
+  "Models/Buildings/Drill.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Drill.blend",
+   "sha": "716d69750b281a06d736668da50a2e921328e15a",
+   "size": 1769610
+  },
+  "Models/Buildings/DrillWreck.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/DrillWreck.blend",
+   "sha": "16c1f0c1d61687bb4ede8f7fdb380bc4eb7e2ad9",
+   "size": 1849444
+  },
+  "Models/Buildings/EnemyNestLarge.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/EnemyNestLarge.blend",
+   "sha": "334ec5ae85e33c4a162f4eb9a9d305500f2b450d",
+   "size": 1256767
+  },
+  "Models/Buildings/Fluid Hopper.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Fluid Hopper.blend",
+   "sha": "f897113b084a0726908c4babd33e2c5b054955f6",
+   "size": 1238691
+  },
+  "Models/Buildings/FusionReactor.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/FusionReactor.blend",
+   "sha": "62d7a83a30ac66a932d7c2bf78aa02f0413a0453",
+   "size": 327924
+  },
+  "Models/Buildings/Heavy_Metal_Furnace.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Heavy_Metal_Furnace.blend",
+   "sha": "162259137df5d2edd0a2e4cd0e14f2b4a54640d4",
+   "size": 6699113
+  },
+  "Models/Buildings/Hopper.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Hopper.blend",
+   "sha": "198b95b0ee7d34d3aed5d674def7a5b6a57ac6c0",
+   "size": 1047437
+  },
+  "Models/Buildings/Lab.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Lab.blend",
+   "sha": "83dc4ef37087746f69b4c5d8ab085735bd816002",
+   "size": 1814352
+  },
+  "Models/Buildings/LaunchPad.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/LaunchPad.blend",
+   "sha": "90b6b8206a20766479d5a4aaa5c28eeb5b344196",
+   "size": 5860217
+  },
+  "Models/Buildings/Repairer.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Repairer.blend",
+   "sha": "e2793ffec5079340534802e8e938f1b3a8ef5982",
+   "size": 2974432
+  },
+  "Models/Buildings/Research-Reactor.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/Research-Reactor.blend",
+   "sha": "4b1183bdd8a0651d5facaaadd8f27b58de850a0d",
+   "size": 3131770
+  },
+  "Models/Buildings/ShipYard.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ShipYard.blend",
+   "sha": "1e8fd524716e87594923ebf0bc1b7b019dafb982",
+   "size": 2300728
+  },
+  "Models/Buildings/SolarPanel.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/SolarPanel.blend",
+   "sha": "60dcce42da0c71c0f598c9b8c1a4215a71cf0a17",
+   "size": 110300
+  },
+  "Models/Buildings/barracks.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/barracks.blend",
+   "sha": "c63287701e976977359ae9f687c61993a3adb972",
+   "size": 3865770
+  },
+  "Models/Buildings/basic_wrecks.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/basic_wrecks.blend",
+   "sha": "d237883d3fcc60e7004fd50a8751dc063a9384f7",
+   "size": 6613585
+  },
+  "Models/Buildings/belt.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/belt.blend",
+   "sha": "a9b258d7273e2a55ee48e7c2c225a5d052fde37f",
+   "size": 1096698
+  },
+  "Models/Buildings/big_drill.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/big_drill.blend",
+   "sha": "10c93bcd8dac5c833079f335b15601cbb5fbb13b",
+   "size": 1684426
+  },
+  "Models/Buildings/boiler.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/boiler.blend",
+   "sha": "3fbd15a1ee59e25e5564964a306e6e6291ffea55",
+   "size": 2036388
+  },
+  "Models/Buildings/caster.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/caster.blend",
+   "sha": "89a7fc977d4a23b4390861d61458f5bb2a2811ca",
+   "size": 2381936
+  },
+  "Models/Buildings/chute.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/chute.blend",
+   "sha": "58970d50047264f7df703c4121e092468796e230",
+   "size": 1488061
+  },
+  "Models/Buildings/construction_hub.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/construction_hub.blend",
+   "sha": "3b687587bcdaafeb48c738370f018a73ab9f0751",
+   "size": 3359100
+  },
+  "Models/Buildings/cryo_plant.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/cryo_plant.blend",
+   "sha": "6a65690d196936ef0cd6e9c83492888381c22885",
+   "size": 1689295
+  },
+  "Models/Buildings/crystal_forge.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/crystal_forge.blend",
+   "sha": "94d0f2b4f8e629a620b45c7a7cdd56ffaa8d5ac9",
+   "size": 5167768
+  },
+  "Models/Buildings/crystalbattery.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/crystalbattery.blend",
+   "sha": "7d757f620235ef2f2d4f2e86dba86a5a2f9d9177",
+   "size": 1409707
+  },
+  "Models/Buildings/dark_matter_reactor.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/dark_matter_reactor.blend",
+   "sha": "db912a2a3237e7e8f9019834d2b188787738e632",
+   "size": 7344329
+  },
+  "Models/Buildings/elevated Belts.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/elevated Belts.blend",
+   "sha": "19a8521c6afb790a48d9fbd2e7772bf7c9b73f06",
+   "size": 1160816
+  },
+  "Models/Buildings/elevatedPipes.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/elevatedPipes.blend",
+   "sha": "70154b6de00a458602917f4a4bf259af2d4f73f8",
+   "size": 1285214
+  },
+  "Models/Buildings/elevator.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/elevator.blend",
+   "sha": "f08591d64434a872adb5ba003557c4afe7fab629",
+   "size": 1015762
+  },
+  "Models/Buildings/enemyTurret.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/enemyTurret.blend",
+   "sha": "bf06109944d5deb88b803dbefed65b11a55f7464",
+   "size": 1077657
+  },
+  "Models/Buildings/fluid_tank.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/fluid_tank.blend",
+   "sha": "4eea23398bb96db0eeb5c4f52a02c204773c2b2d",
+   "size": 1233724
+  },
+  "Models/Buildings/foundry.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/foundry.blend",
+   "sha": "bf4e5e8eb283ff69d8af8ffabd068d96a4e3c28c",
+   "size": 2762055
+  },
+  "Models/Buildings/furnace.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/furnace.blend",
+   "sha": "79abc0d6a53f580cedb7a2e4a7df806a2645fa88",
+   "size": 1498797
+  },
+  "Models/Buildings/gas_collector 1.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/gas_collector 1.blend",
+   "sha": "426cc6e99b578a9239affc0a0bb6f7ccf2db589c",
+   "size": 1941534
+  },
+  "Models/Buildings/gas_collector.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/gas_collector.blend",
+   "sha": "a20e7e4aef499f2c322e2398b0c0f1fad4108631",
+   "size": 3744601
+  },
+  "Models/Buildings/ironinc-armorworks.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-armorworks.blend",
+   "sha": "2744a478b4c712ab6e37ffe954cd8399779386a6",
+   "size": 8302764
+  },
+  "Models/Buildings/ironinc-armory-II.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-armory-II.blend",
+   "sha": "67921e729c293aba741b360cd7d13b72d147c6b5",
+   "size": 2581544
+  },
+  "Models/Buildings/ironinc-assembler.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-assembler.blend",
+   "sha": "9dea38e381906837cd193835b93882203b44e8cd",
+   "size": 2178248
+  },
+  "Models/Buildings/ironinc-crafter.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-crafter.blend",
+   "sha": "5f8a5112abf0a97e7518dd33b572241c22fd8139",
+   "size": 3580544
+  },
+  "Models/Buildings/ironinc-drill.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-drill.blend",
+   "sha": "79230d35ca111ca887a3d186f7083c12115f33e3",
+   "size": 4207728
+  },
+  "Models/Buildings/ironinc-drillchute.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-drillchute.blend",
+   "sha": "6e8653541851c05b74bb1e5f5258ec47b73c1e24",
+   "size": 4895762
+  },
+  "Models/Buildings/ironinc-electric-furnace.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-electric-furnace.blend",
+   "sha": "7df8183a2086b2b0254a743384b98fdb2707727d",
+   "size": 2650521
+  },
+  "Models/Buildings/ironinc-energy-drill.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-energy-drill.blend",
+   "sha": "4281b9a705f49b16f4ebd89d3faca2da0af8d9ff",
+   "size": 4799976
+  },
+  "Models/Buildings/ironinc-energystorage.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-energystorage.blend",
+   "sha": "8356142269e807e11d32cc1cb9c371b5b56ed4ea",
+   "size": 3656128
+  },
+  "Models/Buildings/ironinc-furnace.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-furnace.blend",
+   "sha": "44e30423682bf04dafe93dbcc3fb5095d95e3afa",
+   "size": 2027828
+  },
+  "Models/Buildings/ironinc-gen.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-gen.blend",
+   "sha": "fe271e757f53dc3c25fdf2479aded6aa3033f953",
+   "size": 2737832
+  },
+  "Models/Buildings/ironinc-logichest.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-logichest.blend",
+   "sha": "3ac3d952962073a7d706bd69140448aa27f06b66",
+   "size": 1735714
+  },
+  "Models/Buildings/ironinc-powerpole.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-powerpole.blend",
+   "sha": "1b8f94e944858f68ed45ad2e76985e416321c7b1",
+   "size": 1471804
+  },
+  "Models/Buildings/ironinc-roboticsfactory.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-roboticsfactory.blend",
+   "sha": "597d587f3b3207da4d9c6cfc0e3f07e4a58497e5",
+   "size": 7068156
+  },
+  "Models/Buildings/ironinc-robotoutpost.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-robotoutpost.blend",
+   "sha": "f0937b9058022d0a9ce3d55185196a354095f041",
+   "size": 2742081
+  },
+  "Models/Buildings/ironinc-tradeplatform-arm.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-tradeplatform-arm.blend",
+   "sha": "8392c18f5297b9ab4f5ca400f3d40a402081c6a2",
+   "size": 1816028
+  },
+  "Models/Buildings/ironinc-tradeplatform-gantry.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-tradeplatform-gantry.blend",
+   "sha": "6c4c677a7577c328693b3a90422ac2f1d1b39427",
+   "size": 1892916
+  },
+  "Models/Buildings/ironinc-tradeplatform-platform.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-tradeplatform-platform.blend",
+   "sha": "8f56c33eab9940dafac5f673052189414053250f",
+   "size": 1322812
+  },
+  "Models/Buildings/ironinc-tradeplatform-rocket.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-tradeplatform-rocket.blend",
+   "sha": "e57f84a09169b1048c87d8a5ea156bee5b781da8",
+   "size": 2853068
+  },
+  "Models/Buildings/ironinc-underground-belt.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/ironinc-underground-belt.blend",
+   "sha": "def52925dfa4a494099f54fcb5f0a65edc2a20a1",
+   "size": 1320420
+  },
+  "Models/Buildings/loader.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/loader.blend",
+   "sha": "4cda6aa88f9862ba392fc16303b54abe92f3fc55",
+   "size": 1016155
+  },
+  "Models/Buildings/mg_turret.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/mg_turret.blend",
+   "sha": "10654bf877e5187736eaaa555473b16ad71953b7",
+   "size": 1349198
+  },
+  "Models/Buildings/nest_small.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/nest_small.blend",
+   "sha": "63b5226ccba3867b9c03dd54f312b79e1266b89c",
+   "size": 2604964
+  },
+  "Models/Buildings/oil_plant.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/oil_plant.blend",
+   "sha": "9cc183dfcdd0db9646fa8e88de0a17c25e78d16e",
+   "size": 2162468
+  },
+  "Models/Buildings/orbital_cannon.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/orbital_cannon.blend",
+   "sha": "1f9695c02e7941f141ac6fa78bd141d213d8147d",
+   "size": 2357234
+  },
+  "Models/Buildings/pipes.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/pipes.blend",
+   "sha": "061671bed51d5a9876fb767aa4a788badfa9211b",
+   "size": 1208400
+  },
+  "Models/Buildings/planet_thruster.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/planet_thruster.blend",
+   "sha": "bdda861c57d7b8a9f25fa1e981f7736f76fdc5c4",
+   "size": 7105607
+  },
+  "Models/Buildings/polymer_plant.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/polymer_plant.blend",
+   "sha": "f3d95725180e9e04f111a732b687cdefd9c09c0d",
+   "size": 3369663
+  },
+  "Models/Buildings/pump.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/pump.blend",
+   "sha": "45691c5fdb3f31270446fef86f69ec3a897dd7d0",
+   "size": 1038275
+  },
+  "Models/Buildings/reactor.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/reactor.blend",
+   "sha": "03ef07597bcd3254896a2a9a593f28fd07825544",
+   "size": 3725684
+  },
+  "Models/Buildings/scaffold.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/scaffold.blend",
+   "sha": "58893d2f242c29cfa69ed63902b4c2f15d99839c",
+   "size": 1446518
+  },
+  "Models/Buildings/splitter.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/splitter.blend",
+   "sha": "381d9b69525794dec09916aa04d1ff1329653088",
+   "size": 1077284
+  },
+  "Models/Buildings/steamCondenser.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/steamCondenser.blend",
+   "sha": "6b7f7a8628e5469a6b8374ca25cc5e85b45535f9",
+   "size": 3286052
+  },
+  "Models/Buildings/steamEngine.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/steamEngine.blend",
+   "sha": "dc56f5c86d88bf6b83911e712e69c2443f13823f",
+   "size": 3193368
+  },
+  "Models/Buildings/steel_furnace.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/steel_furnace.blend",
+   "sha": "02e9161358740e81b8f3332082d101c2a9f9389c",
+   "size": 3715119
+  },
+  "Models/Buildings/substation.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/substation.blend",
+   "sha": "43b321bc62b0931696dbeddf3fda3c346889444b",
+   "size": 2414116
+  },
+  "Models/Buildings/trackpillar.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/trackpillar.blend",
+   "sha": "5e860fb4af5876fd32d63c2bffda4467187bfd4c",
+   "size": 4107918
+  },
+  "Models/Buildings/trackstation.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/trackstation.blend",
+   "sha": "049204c53178272941c286e833a7361325d6eb5c",
+   "size": 1887299
+  },
+  "Models/Buildings/waste_tower.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/waste_tower.blend",
+   "sha": "41e22dd357aad222b5f8655408a7c265d3b172e0",
+   "size": 2320265
+  },
+  "Models/Buildings/wind_turbine.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/wind_turbine.blend",
+   "sha": "681bd44fb3e9e32b1c1a1e32a53c40aaa45f15af",
+   "size": 2482813
+  },
+  "Models/Buildings/world_laser.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Buildings/world_laser.blend",
+   "sha": "0a01e5e18a05f8aefccb9e49a3132c91e0c50b26",
+   "size": 2462420
+  },
+  "Models/Entities/Bomber guy.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/Bomber guy.blend",
+   "sha": "9d532dade49482c6803dea57ee6fa19617d8d7c9",
+   "size": 6204952
+  },
+  "Models/Entities/enemyBot.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/enemyBot.blend",
+   "sha": "a6d2aa7aab1ddcffa0579f8b188219bd78e863d0",
+   "size": 2199785
+  },
+  "Models/Entities/gatling_drone.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/gatling_drone.blend",
+   "sha": "413062c4484fad72df0094eddb15c35ac6908418",
+   "size": 3394427
+  },
+  "Models/Entities/ironinc-player.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/ironinc-player.blend",
+   "sha": "fc82cbe6934ee71122341f5268d00e029cc33287",
+   "size": 2910417
+  },
+  "Models/Entities/ironinc-sniperdrone.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/ironinc-sniperdrone.blend",
+   "sha": "e4875840f459a27ba28ed98ece85c255a4fba7e8",
+   "size": 3317562
+  },
+  "Models/Entities/ironinc-worker-drone.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/ironinc-worker-drone.blend",
+   "sha": "48c0dc0b20e50d73a8a024fe5ff82477987e9efe",
+   "size": 1625589
+  },
+  "Models/Entities/player_tank.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/player_tank.blend",
+   "sha": "da567554cbf1d558292af57c452e9a9bbbe1c1d0",
+   "size": 2732081
+  },
+  "Models/Entities/train_engine.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Entities/train_engine.blend",
+   "sha": "6ca40bd8bb6ab4f0cf6c37665d450eb8e1ecce8f",
+   "size": 2133404
+  },
+  "Models/Items/Bearing.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Bearing.blend",
+   "sha": "b39c48cc2e6a874e121de1aa83228145df76df0b",
+   "size": 1133628
+  },
+  "Models/Items/CopperCoil.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/CopperCoil.blend",
+   "sha": "de089dd718cdef799ae2d22d14bd5964380ad48e",
+   "size": 1202781
+  },
+  "Models/Items/Dark Matter.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Dark Matter.blend",
+   "sha": "cedca4890e4525a2c59eac82b9ca3e7604179241",
+   "size": 1096739
+  },
+  "Models/Items/Electromagnet.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Electromagnet.blend",
+   "sha": "8648a1eaa79398f656846badb474cb052735ff13",
+   "size": 1134612
+  },
+  "Models/Items/Fiber.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Fiber.blend",
+   "sha": "3c37f7f3bd410a5ef9a0b2f40e95096fb37f359d",
+   "size": 1195645
+  },
+  "Models/Items/FuelCell.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/FuelCell.blend",
+   "sha": "cb8a28d1eca8012db27d1af9ff65d0f14aa2654a",
+   "size": 1158951
+  },
+  "Models/Items/FusionCell.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/FusionCell.blend",
+   "sha": "7e4f8a964813c6796fa1bc043e29d0c9dbb101d9",
+   "size": 94106
+  },
+  "Models/Items/IronBolt.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/IronBolt.blend",
+   "sha": "a4c2a7f372d4fdf6b1adea87e5e8849b04accc70",
+   "size": 1302329
+  },
+  "Models/Items/IronRods.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/IronRods.blend",
+   "sha": "45e7b74fab4951ff075e67a793801fbab9fa1ac5",
+   "size": 3159141
+  },
+  "Models/Items/Magnet.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Magnet.blend",
+   "sha": "29be78237821d3b0f0d47654bb8cba0c6a3a248a",
+   "size": 1099614
+  },
+  "Models/Items/Motor.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Motor.blend",
+   "sha": "4277f6406cf550b2cff0c73a67b5d63c08f8aab9",
+   "size": 1112252
+  },
+  "Models/Items/Polymer.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Polymer.blend",
+   "sha": "89065647d78c0e4855c8bea0ea7de45441ae0c5d",
+   "size": 1103229
+  },
+  "Models/Items/RefinedSilicon.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/RefinedSilicon.blend",
+   "sha": "e19a7b5a8d25bae3ce143d894fc129118757b093",
+   "size": 1085807
+  },
+  "Models/Items/RocketPart.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/RocketPart.blend",
+   "sha": "449c14bf6e9f81652a7b468c5fc51b703b3ab59a",
+   "size": 1445617
+  },
+  "Models/Items/RocketRepairKit.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/RocketRepairKit.blend",
+   "sha": "9e79a1d439d13145c5d109dfe77795ee6f149e8e",
+   "size": 93994
+  },
+  "Models/Items/SciencePack.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/SciencePack.blend",
+   "sha": "c6f1d640635da7b5141771a3a7b5e91c27a32f7c",
+   "size": 1094286
+  },
+  "Models/Items/Sludge.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/Sludge.blend",
+   "sha": "2301f979bf4e0160fae88db5fb35da4be7bb6ffb",
+   "size": 1084831
+  },
+  "Models/Items/SteelFrame.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/SteelFrame.blend",
+   "sha": "e77e13a0fd14e81895c6ba0c46e1bffb238e8e59",
+   "size": 1086037
+  },
+  "Models/Items/explosive.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/explosive.blend",
+   "sha": "f9dbcbf6402db3a516b99e63e6d04aa0e6f3eb04",
+   "size": 1130178
+  },
+  "Models/Items/ironinc-items.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/ironinc-items.blend",
+   "sha": "17a4807a87ccde2389d95a9fadf7d752d45b4fb7",
+   "size": 4601316
+  },
+  "Models/Items/ironinc-items2.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/ironinc-items2.blend",
+   "sha": "ab74ec857524d5b6b075dbda1b4edd6e43dd4334",
+   "size": 3407770
+  },
+  "Models/Items/ironinc-items3.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/ironinc-items3.blend",
+   "sha": "ce1bcda483a218e11c520fee44e0802004ff43ef",
+   "size": 5286199
+  },
+  "Models/Items/ironinc-items4-ammo.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/ironinc-items4-ammo.blend",
+   "sha": "098c416461a5901a938e0cef3490df0f96f962be",
+   "size": 3759478
+  },
+  "Models/Items/ironinc-ores.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/ironinc-ores.blend",
+   "sha": "819ed9632fc1ceb8f3bbabe4c5063685b6da0831",
+   "size": 3267024
+  },
+  "Models/Items/silicon Ore.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Items/silicon Ore.blend",
+   "sha": "6f7593014139332cf80044d8046daa7e4cdb8a61",
+   "size": 3053340
+  },
+  "Models/Other/CableMesh.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Other/CableMesh.blend",
+   "sha": "6319bcaebc4cbf951d3a76b86559a6f681c3f27f",
+   "size": 1054661
+  },
+  "Models/Other/Geyser.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Other/Geyser.blend",
+   "sha": "1a7806f8a05537034333d4cf7763d8c7d7640495",
+   "size": 1614707
+  },
+  "Models/Other/Rock.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Other/Rock.blend",
+   "sha": "7a5359706e9df6f36a8728969b9e9bfb1c0f0235",
+   "size": 477202
+  },
+  "Models/Other/TrackMesh.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Other/TrackMesh.blend",
+   "sha": "f6b1ae2e31d4d64ecea39da4029482e2db6c447e",
+   "size": 1133888
+  },
+  "Models/Other/ironinc-player-scanner.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Other/ironinc-player-scanner.blend",
+   "sha": "db93b031de01c7987873f457de837039aecb9c19",
+   "size": 894004
+  },
+  "Models/Other/pinetree.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Other/pinetree.blend",
+   "sha": "1784a8712101d75d2cc8ae151f8b002b11e47db1",
+   "size": 1038890
+  },
+  "Models/Prototypes/Endgame/Behemoth.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/Behemoth.blend",
+   "sha": "4c42313278bb5e7a2d7686500b05342211008534",
+   "size": 132730
+  },
+  "Models/Prototypes/Endgame/EMC.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/EMC.blend",
+   "sha": "b5053e1f824cd20f56b526afd761722ce664410e",
+   "size": 89088
+  },
+  "Models/Prototypes/Endgame/Flamethrower.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/Flamethrower.blend",
+   "sha": "d7b30317617cfad187175af044a620865addcbfa",
+   "size": 103505
+  },
+  "Models/Prototypes/Endgame/IncendiaryShell.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/IncendiaryShell.blend",
+   "sha": "7a234d1c6b651979a3bc82706cecb42710c9538d",
+   "size": 98885
+  },
+  "Models/Prototypes/Endgame/LaserDrone.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/LaserDrone.blend",
+   "sha": "5a04c2d496315d9a49b0f5e7b16df1cdadb99e09",
+   "size": 130571
+  },
+  "Models/Prototypes/Endgame/MatterCreator.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/MatterCreator.blend",
+   "sha": "363423aab17e31724b7fe91a63e4c157cab3da2f",
+   "size": 125810
+  },
+  "Models/Prototypes/Endgame/TentacleT1.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/TentacleT1.blend",
+   "sha": "6efe25c87ac2e4981c6fb19881f218d3319f74c9",
+   "size": 104554
+  },
+  "Models/Prototypes/Endgame/TentacleT2.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/TentacleT2.blend",
+   "sha": "462f574eb63645efd2260c1bf066f1f8c0e3d192",
+   "size": 103997
+  },
+  "Models/Prototypes/Endgame/TentacleT3.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/TentacleT3.blend",
+   "sha": "c6f78637b50d7558b56b90c819bfcdac960fe120",
+   "size": 104495
+  },
+  "Models/Prototypes/Endgame/TeslaCoil.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/Endgame/TeslaCoil.blend",
+   "sha": "bcaa79e217bfe033abc3c09a271945ceb7da5fdc",
+   "size": 107875
+  },
+  "Models/Prototypes/EnemyTiers/EnemyBotT2.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/EnemyTiers/EnemyBotT2.blend",
+   "sha": "e152f90bcf648bbce6e4698a0ff1272e696ba597",
+   "size": 116665
+  },
+  "Models/Prototypes/EnemyTiers/EnemyBotT3.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/EnemyTiers/EnemyBotT3.blend",
+   "sha": "b987c67b398faa48e24102b38cde1ea10cdb7c4a",
+   "size": 120229
+  },
+  "Models/Prototypes/EnemyTiers/EnemyNestT2.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/EnemyTiers/EnemyNestT2.blend",
+   "sha": "3a2338379331abbcc2591d3760763dc956d241fe",
+   "size": 155418
+  },
+  "Models/Prototypes/EnemyTiers/EnemyNestT3.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Prototypes/EnemyTiers/EnemyNestT3.blend",
+   "sha": "7ce707da261a9de0dd37650a6fc551d0aae6c47a",
+   "size": 149499
+  },
+  "Models/Space/DefaultPlanet.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/DefaultPlanet.blend",
+   "sha": "0c1277006d951fd1770c89447d7c29b5ffb1210a",
+   "size": 1198764
+  },
+  "Models/Space/DeployerRocket.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/DeployerRocket.blend",
+   "sha": "e4cba583f81298311f21e07c84d6c06a37447ced",
+   "size": 4451831
+  },
+  "Models/Space/DetailedPlanet.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/DetailedPlanet.blend",
+   "sha": "2067c0f539555ee3a8714a4de14aa93d9cb36e63",
+   "size": 2656632
+  },
+  "Models/Space/EnemyFighter.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/EnemyFighter.blend",
+   "sha": "40366462936ac5d417f4c0b7f689a53e60452c84",
+   "size": 4356527
+  },
+  "Models/Space/LargeSteamRocket_Large.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/LargeSteamRocket_Large.blend",
+   "sha": "7d9fd7df8b68a4394efbba663c1037a08f9e1823",
+   "size": 8734642
+  },
+  "Models/Space/LargeSteamRocket_Small.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/LargeSteamRocket_Small.blend",
+   "sha": "f9f385a2050d84209d24189e07d0bbc9be56378f",
+   "size": 7242953
+  },
+  "Models/Space/RocketProbe.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/RocketProbe.blend",
+   "sha": "cff32b180544b5ab6dace204cd7e589a39c04103",
+   "size": 2189311
+  },
+  "Models/Space/SmallOilRocket.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/SmallOilRocket.blend",
+   "sha": "453ffd19cbe34dd4afba729f375c81c7af22087e",
+   "size": 4683301
+  },
+  "Models/Space/SmallSteamRocket_Large.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/SmallSteamRocket_Large.blend",
+   "sha": "d2fd33d3cf5e300a16fb28110ac08287aaeac034",
+   "size": 2777873
+  },
+  "Models/Space/SmallSteamRocket_Small.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/SmallSteamRocket_Small.blend",
+   "sha": "d76c52a99a93434dd9be038121757349070a7661",
+   "size": 3305509
+  },
+  "Models/Space/SmallUnits.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/SmallUnits.blend",
+   "sha": "ab273d49c266a131b5c007c5e31c4e7833d651f8",
+   "size": 1217769
+  },
+  "Models/Space/SteamProbe.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/SteamProbe.blend",
+   "sha": "7f7c2e9d6591e4196d24aaf87fc0d52dcaafb17d",
+   "size": 2123020
+  },
+  "Models/Space/battleship.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/battleship.blend",
+   "sha": "4dfc7dc86e2e5797e2c42f4f4e5a95f81c7b04ba",
+   "size": 2982146
+  },
+  "Models/Space/bomber.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/bomber.blend",
+   "sha": "5d7175a494f3bd5bad9def76f30839083a7f9c10",
+   "size": 4360609
+  },
+  "Models/Space/carrier.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/carrier.blend",
+   "sha": "2ed9e788105cf39dbaacd6abfc18f45ad86df1ff",
+   "size": 4945870
+  },
+  "Models/Space/cruiser.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/cruiser.blend",
+   "sha": "6980ed25748d33bbcb4fa482fd3cbef5dac8817b",
+   "size": 1761603
+  },
+  "Models/Space/destroyer.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/destroyer.blend",
+   "sha": "e067e6cc5f3497768d4d4f4e6418a26e8a5d9d95",
+   "size": 3334839
+  },
+  "Models/Space/enemy frigate.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/enemy frigate.blend",
+   "sha": "fe8d5dd5788263215908c18acddba0e4fee57b88",
+   "size": 1364444
+  },
+  "Models/Space/fighter.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/fighter.blend",
+   "sha": "2b299bb931e1a4b9b2a19437093eef8438454fc8",
+   "size": 1236014
+  },
+  "Models/Space/fighterMissile.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/fighterMissile.blend",
+   "sha": "e689a43aa2350a73e425ad5b6556165ed3d42520",
+   "size": 2810228
+  },
+  "Models/Space/frigate.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/frigate.blend",
+   "sha": "4c8c1816a288f738af6894a4101d47708e63926f",
+   "size": 7094100
+  },
+  "Models/Space/large_cargo.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Space/large_cargo.blend",
+   "sha": "060f01ceff72367c36a0748daf258932eea4a573",
+   "size": 6852548
+  },
+  "Models/Terrain/Copper Charred Rock Albedo.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Copper Charred Rock Albedo.png",
+   "sha": "4c36a17c02a1f594d6fa1ed45f335dda04b87304",
+   "size": 2333249
+  },
+  "Models/Terrain/Copper Charred Rock Normal.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Copper Charred Rock Normal.png",
+   "sha": "11eaf8ca237068614e53bd5f65338be6d68306a2",
+   "size": 2743165
+  },
+  "Models/Terrain/Oil Exposed Rock Dirt Albedo.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Oil Exposed Rock Dirt Albedo.png",
+   "sha": "d165fde9496d8eda41a73b9dc737a714b19f21b2",
+   "size": 3126512
+  },
+  "Models/Terrain/Oil Exposed Rock Dirt Normal.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Oil Exposed Rock Dirt Normal.png",
+   "sha": "9baec26cb50ab77cb86b20176259e831b028e0b9",
+   "size": 2795276
+  },
+  "Models/Terrain/Oil Scarred Ground Albedo.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Oil Scarred Ground Albedo.png",
+   "sha": "59a8990c34160cfa67430e18b99195f600f01a42",
+   "size": 3361591
+  },
+  "Models/Terrain/Oil Scarred Ground Normal.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Oil Scarred Ground Normal.png",
+   "sha": "2ce968f047fbc87be25fa62ac571a584eb5bb39c",
+   "size": 3255508
+  },
+  "Models/Terrain/Oil Toon Basalt Albedo.png": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/Oil Toon Basalt Albedo.png",
+   "sha": "5a8c4f0e6991447ad2b701618465b46f8156b495",
+   "size": 1727592
+  },
+  "Models/Terrain/duneMesh.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/duneMesh.blend",
+   "sha": "29a489392335d19d7aa044c3f6d3c6de4b1de783",
+   "size": 5906073
+  },
+  "Models/Terrain/duneMountains 1.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/duneMountains 1.blend",
+   "sha": "25c36a6c1fb22b99e5f541cae95b3f49dd0cd2ea",
+   "size": 622349
+  },
+  "Models/Terrain/duneMountains.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/duneMountains.blend",
+   "sha": "f9503a298f18c7de67f936af74f82925057bfe66",
+   "size": 467040
+  },
+  "Models/Terrain/groundPlane.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/groundPlane.blend",
+   "sha": "0b32d9aec0c4f6fe35f45d3ed7e8430674d7da85",
+   "size": 2877205
+  },
+  "Models/Terrain/rock assets desert.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/Models/Terrain/rock assets desert.blend",
+   "sha": "ff8bf33261ee3986aedc00e61e7a8be8e22fe0de",
+   "size": 564776
+  },
+  "Models/Texture/ArmorWorksDoorUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/ArmorWorksDoorUV.png",
+   "sha": "879afd25fdba1224334977a67c81fea04108d789",
+   "size": 83915
+  },
+  "Models/Texture/ArmorWorksUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/ArmorWorksUV.png",
+   "sha": "54e9744928efac80db5d86e5767b42d53e693360",
+   "size": 1117700
+  },
+  "Models/Texture/ArmorworksIIUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/ArmorworksIIUV.png",
+   "sha": "1f3626283a5ab7fc5bcfa92dd7e69be794aa3145",
+   "size": 934309
+  },
+  "Models/Texture/AssemblerUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/AssemblerUV.png",
+   "sha": "083e4131a0d073da4ad071f5255d2389aeffec94",
+   "size": 966407
+  },
+  "Models/Texture/BeltLoaderUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/BeltLoaderUV.png",
+   "sha": "3df8226d3c18cbd57cce190799d109ad06b1c519",
+   "size": 125174
+  },
+  "Models/Texture/BomberDroneUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/BomberDroneUV.png",
+   "sha": "5260a36204169702385b71e8c632f1428d13b075",
+   "size": 1371375
+  },
+  "Models/Texture/CoalOre.png": {
+   "source": "models",
+   "path": "IronInc/Texture/CoalOre.png",
+   "sha": "f82a042b479a96c82e1254b1791f4700e75af1c7",
+   "size": 584661
+  },
+  "Models/Texture/CopperOre.png": {
+   "source": "models",
+   "path": "IronInc/Texture/CopperOre.png",
+   "sha": "a6e6945bc9302ab080c80d99286fb24ac1e6de33",
+   "size": 1074473
+  },
+  "Models/Texture/CrafterUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/CrafterUV.png",
+   "sha": "7f9d131322dbcd432eb0e36bc00391366bdc9d48",
+   "size": 976194
+  },
+  "Models/Texture/DrillChuteUV2.png": {
+   "source": "models",
+   "path": "IronInc/Texture/DrillChuteUV2.png",
+   "sha": "f863feddeffa8c658bbda8b0db0174388c94d0cc",
+   "size": 660472
+  },
+  "Models/Texture/DrillUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/DrillUV.png",
+   "sha": "f45224765b7d826f80df4a760af15ac70337f64a",
+   "size": 1211912
+  },
+  "Models/Texture/ElectricFurnaceUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/ElectricFurnaceUV.png",
+   "sha": "9f417bea107aeef2637d4ba50f93fa539204cb61",
+   "size": 946640
+  },
+  "Models/Texture/FurnaceUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/FurnaceUV.png",
+   "sha": "dabf909a921a4a08a5fae59497ea2505f7ed03c3",
+   "size": 648832
+  },
+  "Models/Texture/GeneratorUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/GeneratorUV.png",
+   "sha": "053a49493474fc47a9c7fe0221c6e0f386d97ec5",
+   "size": 526234
+  },
+  "Models/Texture/HeadquartersUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/HeadquartersUV.png",
+   "sha": "c71a018ae94fe9313a3e053ad29dbc20d0485e01",
+   "size": 874040
+  },
+  "Models/Texture/IngotUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/IngotUV.png",
+   "sha": "afe20dbbefd566fa74bb1d3160899be62d15b89d",
+   "size": 474669
+  },
+  "Models/Texture/IronOre.png": {
+   "source": "models",
+   "path": "IronInc/Texture/IronOre.png",
+   "sha": "afe5765e9a78e43a87a55977c5cbd9e90a3f3eee",
+   "size": 865951
+  },
+  "Models/Texture/Items2UV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/Items2UV.png",
+   "sha": "534bd25cd74726e6af3ea460973343e87fd2ea4b",
+   "size": 869189
+  },
+  "Models/Texture/Items3UV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/Items3UV.png",
+   "sha": "468815e3361d3f71815388eeb68bfb28e3420648",
+   "size": 1427665
+  },
+  "Models/Texture/Items4UV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/Items4UV.png",
+   "sha": "f836dc54094860da1f1484eca48fa0fb96a01ec7",
+   "size": 1100242
+  },
+  "Models/Texture/LaserDrillUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/LaserDrillUV.png",
+   "sha": "8681039898eda80bb5dfc0808b9567bbdfb01989",
+   "size": 1111002
+  },
+  "Models/Texture/LogiChestUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/LogiChestUV.png",
+   "sha": "c29b6b1350c9a2a61bbbb13a4c52f4031c1a9c8b",
+   "size": 719698
+  },
+  "Models/Texture/PlayerBotUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/PlayerBotUV.png",
+   "sha": "59967c0941888bb10d7fe5f82572798a20a9d286",
+   "size": 925001
+  },
+  "Models/Texture/RoboOutpostUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/RoboOutpostUV.png",
+   "sha": "bfe4eab6d77d99b332a43e6a55eb2aadde26d053",
+   "size": 871517
+  },
+  "Models/Texture/RoboticsFactoryUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/RoboticsFactoryUV.png",
+   "sha": "d886f161c540c5707e9dcb67ffe68fdfdae76467",
+   "size": 554005
+  },
+  "Models/Texture/SmallPowerPoleUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/SmallPowerPoleUV.png",
+   "sha": "453240579498cbec7dbcdb02df4710b58aea9646",
+   "size": 520258
+  },
+  "Models/Texture/SniperDroneUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/SniperDroneUV.png",
+   "sha": "cf399c94157ed01e36b0df2cb1f724b69ffe8234",
+   "size": 829740
+  },
+  "Models/Texture/StoneOreUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/StoneOreUV.png",
+   "sha": "bdc2bfca26820a3a251a3d35c3cce7d1074f79a1",
+   "size": 628004
+  },
+  "Models/Texture/Tank1UV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/Tank1UV.png",
+   "sha": "4b5e4b5a56737456ba93e57aab644ef1864ea69f",
+   "size": 927406
+  },
+  "Models/Texture/TeslaUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/TeslaUV.png",
+   "sha": "c9014774b9074e09b0e7d9763069df098e9c10b6",
+   "size": 1158733
+  },
+  "Models/Texture/TradePlatformUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/TradePlatformUV.png",
+   "sha": "8618e6de5919fc32e314c683635c576da8743aa1",
+   "size": 1623371
+  },
+  "Models/Texture/UndergroundBeltUV.png": {
+   "source": "models",
+   "path": "IronInc/Texture/UndergroundBeltUV.png",
+   "sha": "52f2daf201af0db7a2da98f2939d88595072e992",
+   "size": 473646
+  },
+  "Models/Texture/WorkerDrone.png": {
+   "source": "models",
+   "path": "IronInc/Texture/WorkerDrone.png",
+   "sha": "f6b7cef7585de6c41346b83f29f1ed2947a4f45b",
+   "size": 842282
+  },
+  "Models/VFX/FlameVFX/FireTexture.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/FlameVFX/FireTexture.png",
+   "sha": "56a77dd8ee7fe7e93c6d8e58dc27351eed863eb1",
+   "size": 60401
+  },
+  "Models/VFX/FlameVFX/FlamethrowerTexture.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/FlameVFX/FlamethrowerTexture.png",
+   "sha": "2f087fff0e9fc74370155131ae0ed6a190c93bfd",
+   "size": 47984
+  },
+  "Models/VFX/LaserBeam/BeamPlane.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/LaserBeam/BeamPlane.blend",
+   "sha": "579f28b18956ade438331fc22d6734af2222a292",
+   "size": 471209
+  },
+  "Models/VFX/LaserBeam/gradient 1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/LaserBeam/gradient 1.png",
+   "sha": "617d777c3d68af7c1d935b94b782029270536c66",
+   "size": 6635
+  },
+  "Models/VFX/LaserBeam/gradient 2.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/LaserBeam/gradient 2.png",
+   "sha": "8b73ee3c6ce264aacb67bea793048d2a36950d41",
+   "size": 6664
+  },
+  "Models/VFX/LaserBeam/laser.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/LaserBeam/laser.png",
+   "sha": "ea081e5d26538cdfe9cb4d674d6dd5ab5c7e4ca9",
+   "size": 732253
+  },
+  "Models/VFX/Models/ironinc-smokemesh.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/Models/ironinc-smokemesh.blend",
+   "sha": "3f196d1490ea3275203654fc7605e610e9f882b0",
+   "size": 994144
+  },
+  "Models/VFX/MuzzleFlash/MuzzleFlash.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/MuzzleFlash/MuzzleFlash.png",
+   "sha": "5da26eb2a28f4ca2a07bcce34413a480cea2b07c",
+   "size": 56012
+  },
+  "Models/VFX/MuzzleFlash/ironinc-muzzle.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/MuzzleFlash/ironinc-muzzle.blend",
+   "sha": "1900b7630e97d4b9ec9b56953fe13a3ef9e03b8d",
+   "size": 919920
+  },
+  "Models/VFX/Nuke/nukemushroom.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/Nuke/nukemushroom.blend",
+   "sha": "e04108545a6b17bf3d067629ef3d986beb2084e8",
+   "size": 933356
+  },
+  "Models/VFX/Snow/Fog 1.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/Snow/Fog 1.png",
+   "sha": "f48b75d68364dc048f6ebeaa428e39b70ea35825",
+   "size": 60608
+  },
+  "Models/VFX/Snow/Fog.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/Snow/Fog.png",
+   "sha": "f48b75d68364dc048f6ebeaa428e39b70ea35825",
+   "size": 60608
+  },
+  "Models/VFX/Textures/FireTexture.png": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/Textures/FireTexture.png",
+   "sha": "56a77dd8ee7fe7e93c6d8e58dc27351eed863eb1",
+   "size": 60401
+  },
+  "Models/VFX/ironinc-smokemesh.blend": {
+   "source": "game",
+   "path": "Assets/Graphics/VFX/ironinc-smokemesh.blend",
+   "sha": "3f196d1490ea3275203654fc7605e610e9f882b0",
+   "size": 994144
+  },
+  "Screenshots/Almanac/G01-labs-research.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G01-labs-research.mp4",
+   "sha": "c1d2d49203ae2e1da86b6c88c6cafa67031c694b",
+   "size": 2822235
+  },
+  "Screenshots/Almanac/G01-labs-research.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G01-labs-research.png",
+   "sha": "0d0f8b2cc512bc3343195933f2a034a8a27b2a82",
+   "size": 2870029
+  },
+  "Screenshots/Almanac/G03-turrets.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G03-turrets.mp4",
+   "sha": "4513af9fcdb12827cd52d3ebe98b171e504d5406",
+   "size": 3663711
+  },
+  "Screenshots/Almanac/G03-turrets.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G03-turrets.png",
+   "sha": "7525d16541a1e58beedb1a2fb54c2fd2d74f7426",
+   "size": 2762742
+  },
+  "Screenshots/Almanac/G04-repairer.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G04-repairer.png",
+   "sha": "888f2a16ff004f90699f6d1b32ff3b0321c5693f",
+   "size": 2767721
+  },
+  "Screenshots/Almanac/G05-barracks.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G05-barracks.png",
+   "sha": "2571d8fdf2aa87f630842b434d04eabbae8e218e",
+   "size": 2830180
+  },
+  "Screenshots/Almanac/G06-barracks-rts.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G06-barracks-rts.mp4",
+   "sha": "d05a04a1d6389730ec0ce9771c54bd6124ff5ba2",
+   "size": 4206376
+  },
+  "Screenshots/Almanac/G06-barracks-rts.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G06-barracks-rts.png",
+   "sha": "0476d8018e6ab4053ec254a0efaad5caa689a7e0",
+   "size": 2799542
+  },
+  "Screenshots/Almanac/G08a-logistics-delivery.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G08a-logistics-delivery.png",
+   "sha": "5328c4d4113021fe41cfd7d4f4ae9b17b8c6fba0",
+   "size": 2658578
+  },
+  "Screenshots/Almanac/G08b-logistics-panel.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G08b-logistics-panel.png",
+   "sha": "35fa00bdddc1f4b6a02a71d577febcd41335becc",
+   "size": 1328831
+  },
+  "Screenshots/Almanac/G08c-chest-logistics.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G08c-chest-logistics.png",
+   "sha": "2b813ce44a74fb7c8c127fbddf80cb3d68b71ef8",
+   "size": 1454420
+  },
+  "Screenshots/Almanac/G09-pump.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G09-pump.png",
+   "sha": "88741b68345dc4a173768259dc495ed6d91f45bc",
+   "size": 2378617
+  },
+  "Screenshots/Almanac/G10-steam-boiler.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G10-steam-boiler.png",
+   "sha": "45389bea1d0ea7d39d44199b0aa5819403e0809e",
+   "size": 2730443
+  },
+  "Screenshots/Almanac/G11-launchpad-steam.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G11-launchpad-steam.png",
+   "sha": "ba5f7568096fcb9ba5cf4d5b14cd23e0bcca613b",
+   "size": 2734530
+  },
+  "Screenshots/Almanac/G16-oil-freighter.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G16-oil-freighter.png",
+   "sha": "2d61e7a0071e3e16923806e79d3b2e9650f17943",
+   "size": 2723571
+  },
+  "Screenshots/Almanac/G18-ship-rescue.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G18-ship-rescue.png",
+   "sha": "4e4f282d6dc0f51298221a3e94cdcbd2f4c8372b",
+   "size": 741014
+  },
+  "Screenshots/Almanac/G19-hyperdrive.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G19-hyperdrive.png",
+   "sha": "468180c09f0321725e6ff38b9a5bf16ba22aa4b7",
+   "size": 694072
+  },
+  "Screenshots/Almanac/G23-generators.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G23-generators.png",
+   "sha": "d3922266196eee0136a95b0dd9ac995b151f6456",
+   "size": 2622913
+  },
+  "Screenshots/Almanac/G25-assembler-recipe.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G25-assembler-recipe.mp4",
+   "sha": "d77535c74d9abcc6de315195922f4f3fafe6b2a4",
+   "size": 572310
+  },
+  "Screenshots/Almanac/G25-assembler-recipe.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G25-assembler-recipe.png",
+   "sha": "ee6c5a45f084bba33cc5ecf7f239f777544a0801",
+   "size": 1700056
+  },
+  "Screenshots/Almanac/G27-constructor.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G27-constructor.png",
+   "sha": "dcb22255381c6916d6e6c44c77b1d1231601bec3",
+   "size": 2832365
+  },
+  "Screenshots/Almanac/G28-underground-belt.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G28-underground-belt.mp4",
+   "sha": "5120b3f636dd98a52c92de879b9382916d6c241f",
+   "size": 1573714
+  },
+  "Screenshots/Almanac/G28-underground-belt.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G28-underground-belt.png",
+   "sha": "8129e36782327c1fab5770ae5b2f9a2b2748661e",
+   "size": 2734661
+  },
+  "Screenshots/Almanac/G29-splitter.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G29-splitter.png",
+   "sha": "7b13371b979b51ead730574d66635cee29650c6f",
+   "size": 2774373
+  },
+  "Screenshots/Almanac/G30a-elevated-crossing.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G30a-elevated-crossing.png",
+   "sha": "db278ed06dba710723b513ceb775a87e9b48bba5",
+   "size": 2711830
+  },
+  "Screenshots/Almanac/G30b-elevated-ramps.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G30b-elevated-ramps.png",
+   "sha": "8ffa490cf29bd3c8e996a9194fb1b90c118617ef",
+   "size": 2730884
+  },
+  "Screenshots/Almanac/G31-elevated-pipe.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G31-elevated-pipe.png",
+   "sha": "adc75f72a7e2c44d9edaf29293afb711a11c3254",
+   "size": 2811725
+  },
+  "Screenshots/Almanac/G32a-hopper.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G32a-hopper.png",
+   "sha": "61a88f0aea9e520ce46444ead444886ecca2f70a",
+   "size": 2819901
+  },
+  "Screenshots/Almanac/G32b-fluid-hopper.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G32b-fluid-hopper.png",
+   "sha": "722e2a8b33c6a5a377f5e672f8138be08ef091d5",
+   "size": 2845004
+  },
+  "Screenshots/Almanac/G33a-feeder.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G33a-feeder.png",
+   "sha": "75e913016f32e7577b1a5352cb520da6cfdce530",
+   "size": 2795558
+  },
+  "Screenshots/Almanac/G33b-unfeeder.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/G33b-unfeeder.png",
+   "sha": "17c6e883570df72560b4c90a2252b214f4c3bf67",
+   "size": 2759282
+  },
+  "Screenshots/Almanac/Other/AssemblerSetup.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/AssemblerSetup.png",
+   "sha": "25827d80708b0f2eb9d33eb55216fc40b2397527",
+   "size": 1669807
+  },
+  "Screenshots/Almanac/Other/Barracks.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Barracks.png",
+   "sha": "d86d170ea617bebe9241bba5c6c8a71954d220dd",
+   "size": 1232497
+  },
+  "Screenshots/Almanac/Other/Boiler.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Boiler.png",
+   "sha": "5c7cc29e4dd3fc26baf64904a00f45e5538a4bee",
+   "size": 1540462
+  },
+  "Screenshots/Almanac/Other/ColonizePlanet.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/ColonizePlanet.png",
+   "sha": "27b2f9f1d469858209a407e9b60d32c6f9ad26b7",
+   "size": 852345
+  },
+  "Screenshots/Almanac/Other/ConstructorSetup.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/ConstructorSetup.png",
+   "sha": "e3d97f5f1d78cd55680d51740bddbfbf5848be38",
+   "size": 1762903
+  },
+  "Screenshots/Almanac/Other/CopperFreightorSetup.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/CopperFreightorSetup.png",
+   "sha": "b3c377396a84fe842983ad21c9f216ec5b94adee",
+   "size": 1754264
+  },
+  "Screenshots/Almanac/Other/Deployer.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Deployer.png",
+   "sha": "d2040dbbbbe07945baaa750f15fb2502f07c42d0",
+   "size": 1767981
+  },
+  "Screenshots/Almanac/Other/Elevator/ElevatorAlmanac1.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/ElevatorAlmanac1.png",
+   "sha": "8e9ba33e95d90268ea18f045ed927b7766718d96",
+   "size": 2373425
+  },
+  "Screenshots/Almanac/Other/Elevator/ElevatorAlmanac2.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/ElevatorAlmanac2.png",
+   "sha": "e37978e8dfd9908cc7b0f78d9bb357b49f919a99",
+   "size": 1996377
+  },
+  "Screenshots/Almanac/Other/Elevator/FeederAlm.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/FeederAlm.png",
+   "sha": "9129b7365c2ab00a008831c94fec0719c88d6f6d",
+   "size": 1001590
+  },
+  "Screenshots/Almanac/Other/Elevator/HopperAlmanac.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/HopperAlmanac.png",
+   "sha": "9fd270105957dd138bca448481509c950543fb91",
+   "size": 1917685
+  },
+  "Screenshots/Almanac/Other/Elevator/PipeElevAlm2.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/PipeElevAlm2.png",
+   "sha": "794740ecd585d6f9cc571d6446c0c476bb5740fe",
+   "size": 2143059
+  },
+  "Screenshots/Almanac/Other/Elevator/PipeElevAlmanac1.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/PipeElevAlmanac1.png",
+   "sha": "59f46336fa908a1365e7ce701edc3987143afaed",
+   "size": 1690887
+  },
+  "Screenshots/Almanac/Other/Elevator/UnfeederAlm.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Elevator/UnfeederAlm.png",
+   "sha": "73773cab5d000867a3ec43d72b9894baa599045b",
+   "size": 2881647
+  },
+  "Screenshots/Almanac/Other/Following.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Following.png",
+   "sha": "c3ee815185fa50577f41e80d753d385499c2b5d3",
+   "size": 748635
+  },
+  "Screenshots/Almanac/Other/Generators.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Generators.png",
+   "sha": "9763d350c1e2ab56cf4d52a3546a46bea19d82b7",
+   "size": 2723551
+  },
+  "Screenshots/Almanac/Other/Hyper Drive.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Hyper Drive.png",
+   "sha": "0a2d61be91715bb484db5a92cf1981d32824be6f",
+   "size": 1680479
+  },
+  "Screenshots/Almanac/Other/Launchpad 2.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Launchpad 2.png",
+   "sha": "e86af1e066387e94044c91ca78e427f9f9a037dd",
+   "size": 2118201
+  },
+  "Screenshots/Almanac/Other/Launchpad.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Launchpad.png",
+   "sha": "e1584aa72c65a8e8c22dc3324fe17e0a5017bc18",
+   "size": 1915269
+  },
+  "Screenshots/Almanac/Other/Logistics 1.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Logistics 1.png",
+   "sha": "857b38d455ef3bff34a2eee412d343661a0e632d",
+   "size": 2451348
+  },
+  "Screenshots/Almanac/Other/Logistics 2.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Logistics 2.png",
+   "sha": "f063065b5013f26a521bf930357c21e1b259c75e",
+   "size": 604725
+  },
+  "Screenshots/Almanac/Other/Logistics 3.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Logistics 3.png",
+   "sha": "0389a379279102475c4af1f9c81c2f6b94ea0c97",
+   "size": 271416
+  },
+  "Screenshots/Almanac/Other/OilFreighterSetup.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/OilFreighterSetup.png",
+   "sha": "e1dc1d429661c87590af77d58a3dad3e159ff922",
+   "size": 1526226
+  },
+  "Screenshots/Almanac/Other/Pump.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Pump.png",
+   "sha": "42945f2063098b2ebc5a8cb9323b7b7e176f1486",
+   "size": 1525449
+  },
+  "Screenshots/Almanac/Other/Repairer.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Repairer.png",
+   "sha": "61eebe85887e82fbbf149694e18e258f1173a4cc",
+   "size": 1284912
+  },
+  "Screenshots/Almanac/Other/ShipAutomation.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/ShipAutomation.png",
+   "sha": "6eaa67ef4942cc856f810ddfee4c2d6718734b53",
+   "size": 1397427
+  },
+  "Screenshots/Almanac/Other/Splitter.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/Splitter.png",
+   "sha": "47047c6b4a60ee4a79d622e5bbfbd3a0e308c0c2",
+   "size": 2159254
+  },
+  "Screenshots/Almanac/Other/StarMap.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/B-Others/StarMap.png",
+   "sha": "8f07397194e350961e99241d3f1ea7a24cd6a227",
+   "size": 1501124
+  },
+  "Screenshots/Almanac/Q01-restrict-storage.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q01-restrict-storage.png",
+   "sha": "f5cce999dcdadb3bf83338b13457e04f632019ed",
+   "size": 1568638
+  },
+  "Screenshots/Almanac/Q02-copy-section.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q02-copy-section.mp4",
+   "sha": "f9ff80b31994a5db1fb7757418e1232894fdc92a",
+   "size": 3476952
+  },
+  "Screenshots/Almanac/Q02-copy-section.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q02-copy-section.png",
+   "sha": "5f1341c9ed19c5ab2211259b6bfd84833d18c2dc",
+   "size": 2689466
+  },
+  "Screenshots/Almanac/Q05-distribute-items.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q05-distribute-items.mp4",
+   "sha": "d536ade0ff2bed81d9e564d735b25b846f8e59b8",
+   "size": 2473989
+  },
+  "Screenshots/Almanac/Q05-distribute-items.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q05-distribute-items.png",
+   "sha": "908506877ec26f2ec7717f3d52cf140479ca14dd",
+   "size": 2907056
+  },
+  "Screenshots/Almanac/Q06-eyedropper.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q06-eyedropper.mp4",
+   "sha": "c97dfc7fcb45019b7816fa8499e2e6b5efe6f623",
+   "size": 2723506
+  },
+  "Screenshots/Almanac/Q06-eyedropper.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q06-eyedropper.png",
+   "sha": "06353d2faff64e6bc5bb91b2ce204999477f3f83",
+   "size": 2895505
+  },
+  "Screenshots/Almanac/Q07-eyedropper-recipe.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q07-eyedropper-recipe.mp4",
+   "sha": "3d1bea95b0ac7959990f9e6e7458e20dcd1c3930",
+   "size": 3055377
+  },
+  "Screenshots/Almanac/Q07-eyedropper-recipe.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q07-eyedropper-recipe.png",
+   "sha": "f7296b75239e1a6535e00b91923191e2fe6d4582",
+   "size": 2891344
+  },
+  "Screenshots/Almanac/Q08-bulk-harvest.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q08-bulk-harvest.mp4",
+   "sha": "29e1e6d2e787b9ece0259ebfd3557d45bf63e633",
+   "size": 1601145
+  },
+  "Screenshots/Almanac/Q08-bulk-harvest.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q08-bulk-harvest.png",
+   "sha": "9405c2560b5c5b6f4a45873916fd8e71bf84b2c2",
+   "size": 2904388
+  },
+  "Screenshots/Almanac/Q09-pickup-items.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q09-pickup-items.mp4",
+   "sha": "f4e6d7082b5d01510bb5cfbbe5ad43cd220a2bf6",
+   "size": 1518657
+  },
+  "Screenshots/Almanac/Q09-pickup-items.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q09-pickup-items.png",
+   "sha": "6db27b6d9b61b73dc74f60f86a2ad8792514e930",
+   "size": 2802692
+  },
+  "Screenshots/Almanac/Q10-player-combat.mp4": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q10-player-combat.mp4",
+   "sha": "bf0eb089b20da6701e841cb70fe7fb921a739c47",
+   "size": 3116009
+  },
+  "Screenshots/Almanac/Q10-player-combat.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q10-player-combat.png",
+   "sha": "fd1a30b0137192996e11fecde2913248f207321c",
+   "size": 2637880
+  },
+  "Screenshots/Almanac/Q11-spectator-view.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Almanac/Shots/Q11-spectator-view.png",
+   "sha": "86ac011451f87feb4d84583e66efc7ba7e6075be",
+   "size": 2826521
+  },
+  "Screenshots/Campaign/attacks.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/attacks.png",
+   "sha": "7d7e9d0b239b876a013924b1d6c9b18993e6f507",
+   "size": 2635213
+  },
+  "Screenshots/Campaign/gdp.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/gdp.png",
+   "sha": "5f992308203de4f7c3dece67f75086ec7d36abf9",
+   "size": 218400
+  },
+  "Screenshots/Campaign/sentinel-icon.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/sentinel-icon.png",
+   "sha": "228d292686e90d876fc7a74981f11a9eca7729cc",
+   "size": 132454
+  },
+  "Screenshots/Campaign/sentinel-lineup.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/sentinel-lineup.png",
+   "sha": "3b619c1eca85e9fcb28ebb4283e38755b4125037",
+   "size": 719233
+  },
+  "Screenshots/Campaign/sentinel-tier-1.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/sentinel-tier-1.png",
+   "sha": "2fed8715fe32b3e5699663ddd1ae19dcf5becc62",
+   "size": 351373
+  },
+  "Screenshots/Campaign/sentinel-tier-3.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/sentinel-tier-3.png",
+   "sha": "01d9d0085e982e83e061cfab231e213adaba1e2d",
+   "size": 362506
+  },
+  "Screenshots/Campaign/sentinel-tier-4.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/sentinel-tier-4.png",
+   "sha": "43cb0c2e974fc84a5544ba7ada4bf5024348135b",
+   "size": 344762
+  },
+  "Screenshots/Campaign/sentinel-tier-5.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/sentinel-tier-5.png",
+   "sha": "e408a99b092c3a1e2c05ae6f0b1d7d1afcdcdec5",
+   "size": 403676
+  },
+  "Screenshots/Campaign/trade-hub.png": {
+   "source": "game",
+   "path": "Assets/Resources/Almanac/Campaign/trade-hub.png",
+   "sha": "a8e9c8b8f693f74df45517f1504c9581b00f270c",
+   "size": 783724
+  },
+  "Screenshots/Store/i1.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i1.png",
+   "sha": "9f38de56f6ec326aa4a89f063f36d431cf61693a",
+   "size": 12110442
+  },
+  "Screenshots/Store/i10.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i10.png",
+   "sha": "a4afaaa7801de723bd5b116b38fbaad5b9f2ea75",
+   "size": 10551721
+  },
+  "Screenshots/Store/i2.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i2.png",
+   "sha": "91ae9f9037cdc9bd6e7b2c9d16900af29a3f86be",
+   "size": 6450170
+  },
+  "Screenshots/Store/i4.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i4.png",
+   "sha": "a85d38a58788808165c8612a564d13ee3230189f",
+   "size": 4806071
+  },
+  "Screenshots/Store/i5.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i5.png",
+   "sha": "e7c857b36d21389f4d86cb2eb5de9a8992b15441",
+   "size": 3581327
+  },
+  "Screenshots/Store/i6.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i6.png",
+   "sha": "c7df92821b0049dba9c1ec8d0f7f53e6463fe6a8",
+   "size": 10980609
+  },
+  "Screenshots/Store/i9.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/i9.png",
+   "sha": "a602086268445c29f01b53e14a3bd75e5a3a3a67",
+   "size": 10992774
+  },
+  "Screenshots/Store/x3.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/x3.png",
+   "sha": "b37c38d626f2ebdf9c0dc26d6c1eef46ca5687b3",
+   "size": 11572292
+  },
+  "Screenshots/Store/x7.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/x7.png",
+   "sha": "8854480f111277f014e7843ef37a1709b3a24213",
+   "size": 14893537
+  },
+  "Screenshots/Store/x8.png": {
+   "source": "game",
+   "path": "Metadata/Steam/Screenshots/x8.png",
+   "sha": "e40cf08137f8af33779792876b94a27f5a3588fc",
+   "size": 9963177
+  },
+  "Screenshots/Tutorial/T01-mining.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T01-mining.png",
+   "sha": "1c81519d686aa8cb9b250666217b2e8096ca5777",
+   "size": 2935637
+  },
+  "Screenshots/Tutorial/T02-craft-furnace.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T02-craft-furnace.png",
+   "sha": "4bab0e538953cedd330f7d5977cac43f46fad9b5",
+   "size": 1562396
+  },
+  "Screenshots/Tutorial/T03-build-furnace.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T03-build-furnace.png",
+   "sha": "a5ccd7a0eb7af4aa9e8cd56058d17bb59b84410a",
+   "size": 2307352
+  },
+  "Screenshots/Tutorial/T04-deconstruction.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T04-deconstruction.png",
+   "sha": "939030cc308957f0221db87cf16ffe458acb02f6",
+   "size": 2429962
+  },
+  "Screenshots/Tutorial/T05-iron-ingots.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T05-iron-ingots.png",
+   "sha": "1392ff911913b55a3cf15c3132f6c5f70c3e2957",
+   "size": 1243554
+  },
+  "Screenshots/Tutorial/T05b-map.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T05b-map.png",
+   "sha": "c05911caa02d057245a767c5a12ef7c38bbb8091",
+   "size": 426712
+  },
+  "Screenshots/Tutorial/T05c-craft-drills.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T05c-craft-drills.png",
+   "sha": "401c2f2532f4bc65dc445d005a385c0ec0ca65ff",
+   "size": 1565938
+  },
+  "Screenshots/Tutorial/T06-power.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T06-power.png",
+   "sha": "4dd36f7594cc52bc2d4c6bf5fd19c35d18888695",
+   "size": 2992671
+  },
+  "Screenshots/Tutorial/T07-drills.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T07-drills.png",
+   "sha": "d4773a934fa0ed371ac39358bfb8fe890dd263c0",
+   "size": 3473313
+  },
+  "Screenshots/Tutorial/T08-loaders.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T08-loaders.png",
+   "sha": "f23776a30c2538b0e5f0fd7278fcc35dd185e0be",
+   "size": 2625563
+  },
+  "Screenshots/Tutorial/T09-loader-placement.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T09-loader-placement.png",
+   "sha": "5125375ea7770c0b1385526e8839280ed2b795f1",
+   "size": 2846627
+  },
+  "Screenshots/Tutorial/T10-unloaders.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T10-unloaders.png",
+   "sha": "c5cb907c41fe986146c918058b2904a3a5903097",
+   "size": 2646874
+  },
+  "Screenshots/Tutorial/T11-loader-usage.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T11-loader-usage.png",
+   "sha": "00f2e12996b004457c271719c4b3657ad1bbdc96",
+   "size": 3544031
+  },
+  "Screenshots/Tutorial/T12-ammo.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T12-ammo.png",
+   "sha": "362f4eff40f2fdf8957d02c1a4e07560e123459b",
+   "size": 1631376
+  },
+  "Screenshots/Tutorial/T12b-generate-power.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T12b-generate-power.png",
+   "sha": "8843d8e10c899213eead8865c2ff2a7c90b84093",
+   "size": 2825730
+  },
+  "Screenshots/Tutorial/T13-research.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T13-research.png",
+   "sha": "b81137e14df85e5ecbb4b4b9104440a46d12af85",
+   "size": 1510612
+  },
+  "Screenshots/Tutorial/T14-assemblers.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T14-assemblers.png",
+   "sha": "d4600e1a304e720dd0e70df1b8a6e261e5f1fb7b",
+   "size": 2913914
+  },
+  "Screenshots/Tutorial/T17-launchpad-sides.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T17-launchpad-sides.png",
+   "sha": "d52ceb75cc31fa9a607aae7866a2c06983115430",
+   "size": 2753968
+  },
+  "Screenshots/Tutorial/T18-fuel-and-pack.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T18-fuel-and-pack.png",
+   "sha": "f218d5bf4128ad1a3e83845dfe93186b49916fb0",
+   "size": 991177
+  },
+  "Screenshots/Tutorial/T19-manual-launch.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T19-manual-launch.png",
+   "sha": "cee739584b39bbc7461025fcb9f28f676151c5ee",
+   "size": 1571749
+  },
+  "Screenshots/Tutorial/T20-steer-to-copper.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T20-steer-to-copper.png",
+   "sha": "1726148164cf720234b7c0f2021260b811706b53",
+   "size": 858038
+  },
+  "Screenshots/Tutorial/T21-colonize.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T21-colonize.png",
+   "sha": "86b72b0676055e0811c16e4aa817c3de23d925c8",
+   "size": 821955
+  },
+  "Screenshots/Tutorial/T23-mine-copper.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T23-mine-copper.png",
+   "sha": "d8a9fd71536a7245576a16bf02c9179810f4c5e7",
+   "size": 3794136
+  },
+  "Screenshots/Tutorial/T25-copper-route.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T25-copper-route.png",
+   "sha": "032e00bb284f43c84e8b89f1603430776fd22434",
+   "size": 1182977
+  },
+  "Screenshots/Tutorial/T26-trading.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T26-trading.png",
+   "sha": "882c26d643631490662a286165992a961074dd5c",
+   "size": 775912
+  },
+  "Screenshots/Tutorial/T27-trade-routes.png": {
+   "source": "game",
+   "path": "Assets/Resources/Scriptables/Tutorial/Shots/T27-trade-routes.png",
+   "sha": "be589ef180e2cf07ae44af6f34b42fc9dc000e87",
+   "size": 1193782
+  }
+ },
+ "blend_images": {
+  "02e9161358740e81b8f3332082d101c2a9f9389c": [
+   "CrafterUV.png"
+  ],
+  "03ef07597bcd3254896a2a9a593f28fd07825544": [
+   "SmallPowerPoleUV.png"
+  ],
+  "049204c53178272941c286e833a7361325d6eb5c": [
+   "CrafterUV.png",
+   "ElectricFurnaceUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "060f01ceff72367c36a0748daf258932eea4a573": [
+   "TradePlatformUV.png",
+   "crate.png"
+  ],
+  "061671bed51d5a9876fb767aa4a788badfa9211b": [],
+  "098c416461a5901a938e0cef3490df0f96f962be": [
+   "Items3UV.png",
+   "Items4UV.png"
+  ],
+  "0a01e5e18a05f8aefccb9e49a3132c91e0c50b26": [
+   "ElectricFurnaceUV.png"
+  ],
+  "0b32d9aec0c4f6fe35f45d3ed7e8430674d7da85": [],
+  "0c1277006d951fd1770c89447d7c29b5ffb1210a": [
+   "TradePlatformUV.png"
+  ],
+  "10654bf877e5187736eaaa555473b16ad71953b7": [
+   "SmallPowerPoleUV.png"
+  ],
+  "10c93bcd8dac5c833079f335b15601cbb5fbb13b": [
+   "GeneratorUV.png"
+  ],
+  "119cee631859697d702b268b1bd18db98b22c14b": [
+   "LogiChestUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "162259137df5d2edd0a2e4cd0e14f2b4a54640d4": [
+   "AssemblerUV.png",
+   "CrafterUV.png",
+   "GeneratorUV.png",
+   "LogiChestUV.png"
+  ],
+  "16c1f0c1d61687bb4ede8f7fdb380bc4eb7e2ad9": [],
+  "1784a8712101d75d2cc8ae151f8b002b11e47db1": [],
+  "17a4807a87ccde2389d95a9fadf7d752d45b4fb7": [
+   "CoalOre.png",
+   "CopperOre.png",
+   "IngotUV.png",
+   "IronOre.png",
+   "StoneOreUV.png"
+  ],
+  "1900b7630e97d4b9ec9b56953fe13a3ef9e03b8d": [],
+  "198b95b0ee7d34d3aed5d674def7a5b6a57ac6c0": [
+   "BeltLoaderUV.png"
+  ],
+  "19a8521c6afb790a48d9fbd2e7772bf7c9b73f06": [],
+  "1a7806f8a05537034333d4cf7763d8c7d7640495": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png"
+  ],
+  "1b8f94e944858f68ed45ad2e76985e416321c7b1": [
+   "SmallPowerPoleUV.png"
+  ],
+  "1e8fd524716e87594923ebf0bc1b7b019dafb982": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png",
+   "RoboOutpostUV.png",
+   "TradePlatformUV.png"
+  ],
+  "1f9695c02e7941f141ac6fa78bd141d213d8147d": [
+   "ElectricFurnaceUV.png"
+  ],
+  "2067c0f539555ee3a8714a4de14aa93d9cb36e63": [
+   "TradePlatformUV.png"
+  ],
+  "2301f979bf4e0160fae88db5fb35da4be7bb6ffb": [
+   "Items2UV.png"
+  ],
+  "25c36a6c1fb22b99e5f541cae95b3f49dd0cd2ea": [],
+  "2744a478b4c712ab6e37ffe954cd8399779386a6": [
+   "ArmorWorksDoorUV.png",
+   "ArmorWorksUV.png",
+   "CrafterUV.png",
+   "Tank1UV.png"
+  ],
+  "29a489392335d19d7aa044c3f6d3c6de4b1de783": [],
+  "29be78237821d3b0f0d47654bb8cba0c6a3a248a": [
+   "Items2UV.png"
+  ],
+  "2b299bb931e1a4b9b2a19437093eef8438454fc8": [
+   "GeneratorUV.png"
+  ],
+  "2ed9e788105cf39dbaacd6abfc18f45ad86df1ff": [
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "334ec5ae85e33c4a162f4eb9a9d305500f2b450d": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png"
+  ],
+  "33c90d20a5ef93c39b6debd3c2b0b490a75f9d88": [],
+  "363423aab17e31724b7fe91a63e4c157cab3da2f": [],
+  "381d9b69525794dec09916aa04d1ff1329653088": [
+   "BeltLoaderUV.png"
+  ],
+  "3a2338379331abbcc2591d3760763dc956d241fe": [],
+  "3ac3d952962073a7d706bd69140448aa27f06b66": [
+   "HeadquartersUV.png",
+   "LogiChestUV.png"
+  ],
+  "3b687587bcdaafeb48c738370f018a73ab9f0751": [
+   "RoboOutpostUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "3c37f7f3bd410a5ef9a0b2f40e95096fb37f359d": [
+   "Items2UV.png"
+  ],
+  "3f196d1490ea3275203654fc7605e610e9f882b0": [],
+  "3fbd15a1ee59e25e5564964a306e6e6291ffea55": [
+   "GeneratorUV.png"
+  ],
+  "40366462936ac5d417f4c0b7f689a53e60452c84": [
+   "RoboOutpostUV.png",
+   "SniperDroneUV.png",
+   "TradePlatformUV.png",
+   "WorkerDrone.png"
+  ],
+  "413062c4484fad72df0094eddb15c35ac6908418": [
+   "SniperDroneUV.png",
+   "WorkerDrone.png"
+  ],
+  "41e22dd357aad222b5f8655408a7c265d3b172e0": [
+   "GeneratorUV.png",
+   "Items2UV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "426cc6e99b578a9239affc0a0bb6f7ccf2db589c": [
+   "CrafterUV.png",
+   "GeneratorUV.png"
+  ],
+  "4277f6406cf550b2cff0c73a67b5d63c08f8aab9": [
+   "Items2UV.png"
+  ],
+  "4281b9a705f49b16f4ebd89d3faca2da0af8d9ff": [
+   "DrillUV.png",
+   "LaserDrillUV.png"
+  ],
+  "43b321bc62b0931696dbeddf3fda3c346889444b": [
+   "Items2UV.png",
+   "SmallPowerPoleUV.png",
+   "TeslaUV.png"
+  ],
+  "449c14bf6e9f81652a7b468c5fc51b703b3ab59a": [
+   "Items2UV.png",
+   "TradePlatformUV.png"
+  ],
+  "44e30423682bf04dafe93dbcc3fb5095d95e3afa": [
+   "FurnaceUV.png"
+  ],
+  "453ffd19cbe34dd4afba729f375c81c7af22087e": [
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "45691c5fdb3f31270446fef86f69ec3a897dd7d0": [],
+  "45e7b74fab4951ff075e67a793801fbab9fa1ac5": [
+   "Items2UV.png"
+  ],
+  "462f574eb63645efd2260c1bf066f1f8c0e3d192": [],
+  "48c0dc0b20e50d73a8a024fe5ff82477987e9efe": [
+   "WorkerDrone.png"
+  ],
+  "4b1183bdd8a0651d5facaaadd8f27b58de850a0d": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png"
+  ],
+  "4c42313278bb5e7a2d7686500b05342211008534": [],
+  "4c8c1816a288f738af6894a4101d47708e63926f": [
+   "TradePlatformUV.png",
+   "crate.png"
+  ],
+  "4cda6aa88f9862ba392fc16303b54abe92f3fc55": [
+   "BeltLoaderUV.png"
+  ],
+  "4dfc7dc86e2e5797e2c42f4f4e5a95f81c7b04ba": [
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "4eea23398bb96db0eeb5c4f52a02c204773c2b2d": [
+   "AssemblerUV.png"
+  ],
+  "579f28b18956ade438331fc22d6734af2222a292": [],
+  "58893d2f242c29cfa69ed63902b4c2f15d99839c": [
+   "SmallPowerPoleUV.png"
+  ],
+  "58970d50047264f7df703c4121e092468796e230": [
+   "BeltLoaderUV.png",
+   "UndergroundBeltUV.png"
+  ],
+  "597d587f3b3207da4d9c6cfc0e3f07e4a58497e5": [
+   "HeadquartersUV.png",
+   "RoboticsFactoryUV.png",
+   "WorkerDrone.png"
+  ],
+  "5a04c2d496315d9a49b0f5e7b16df1cdadb99e09": [],
+  "5d7175a494f3bd5bad9def76f30839083a7f9c10": [
+   "TradePlatformUV.png",
+   "crate.png"
+  ],
+  "5e860fb4af5876fd32d63c2bffda4467187bfd4c": [
+   "CrafterUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "5f8a5112abf0a97e7518dd33b572241c22fd8139": [
+   "CrafterUV.png"
+  ],
+  "60dcce42da0c71c0f598c9b8c1a4215a71cf0a17": [],
+  "62d7a83a30ac66a932d7c2bf78aa02f0413a0453": [],
+  "6319bcaebc4cbf951d3a76b86559a6f681c3f27f": [
+   "Items3UV.png"
+  ],
+  "63b5226ccba3867b9c03dd54f312b79e1266b89c": [
+   "RoboOutpostUV.png"
+  ],
+  "67921e729c293aba741b360cd7d13b72d147c6b5": [
+   "ArmorworksIIUV.png"
+  ],
+  "681bd44fb3e9e32b1c1a1e32a53c40aaa45f15af": [
+   "CrafterUV.png"
+  ],
+  "6980ed25748d33bbcb4fa482fd3cbef5dac8817b": [],
+  "6a65690d196936ef0cd6e9c83492888381c22885": [
+   "CrafterUV.png",
+   "GeneratorUV.png"
+  ],
+  "6b7f7a8628e5469a6b8374ca25cc5e85b45535f9": [
+   "GeneratorUV.png"
+  ],
+  "6c4c677a7577c328693b3a90422ac2f1d1b39427": [
+   "TradePlatformUV.png"
+  ],
+  "6ca40bd8bb6ab4f0cf6c37665d450eb8e1ecce8f": [
+   "SniperDroneUV.png",
+   "WorkerDrone.png"
+  ],
+  "6e8653541851c05b74bb1e5f5258ec47b73c1e24": [
+   "Booleans.png",
+   "DrillChuteUV.png",
+   "DrillChuteUV2.png",
+   "DrillUV.png"
+  ],
+  "6efe25c87ac2e4981c6fb19881f218d3319f74c9": [],
+  "6f7593014139332cf80044d8046daa7e4cdb8a61": [
+   "CoalOre.png",
+   "CopperOre.png",
+   "IronOre.png",
+   "StoneOreUV.png"
+  ],
+  "70154b6de00a458602917f4a4bf259af2d4f73f8": [],
+  "716d69750b281a06d736668da50a2e921328e15a": [],
+  "79230d35ca111ca887a3d186f7083c12115f33e3": [
+   "DrillUV.png"
+  ],
+  "79abc0d6a53f580cedb7a2e4a7df806a2645fa88": [
+   "FurnaceUV.png"
+  ],
+  "7a234d1c6b651979a3bc82706cecb42710c9538d": [],
+  "7a5359706e9df6f36a8728969b9e9bfb1c0f0235": [],
+  "7ce707da261a9de0dd37650a6fc551d0aae6c47a": [],
+  "7d757f620235ef2f2d4f2e86dba86a5a2f9d9177": [
+   "CrafterUV.png"
+  ],
+  "7d9fd7df8b68a4394efbba663c1037a08f9e1823": [
+   "TradePlatformUV.png",
+   "crate.png"
+  ],
+  "7df8183a2086b2b0254a743384b98fdb2707727d": [
+   "ElectricFurnaceUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "7e4f8a964813c6796fa1bc043e29d0c9dbb101d9": [],
+  "7f7c2e9d6591e4196d24aaf87fc0d52dcaafb17d": [
+   "RoboOutpostUV.png",
+   "TradePlatformUV.png"
+  ],
+  "819ed9632fc1ceb8f3bbabe4c5063685b6da0831": [
+   "CoalOre.png",
+   "CopperOre.png",
+   "IronOre.png",
+   "StoneOreUV.png"
+  ],
+  "8356142269e807e11d32cc1cb9c371b5b56ed4ea": [
+   "Items2UV.png",
+   "Items3UV.png",
+   "TeslaUV.png"
+  ],
+  "8392c18f5297b9ab4f5ca400f3d40a402081c6a2": [
+   "TradePlatformUV.png"
+  ],
+  "83dc4ef37087746f69b4c5d8ab085735bd816002": [
+   "ElectricFurnaceUV.png"
+  ],
+  "8648a1eaa79398f656846badb474cb052735ff13": [
+   "Items2UV.png"
+  ],
+  "89065647d78c0e4855c8bea0ea7de45441ae0c5d": [
+   "Items2UV.png"
+  ],
+  "89a7fc977d4a23b4390861d61458f5bb2a2811ca": [
+   "AssemblerUV.png",
+   "CrafterUV.png"
+  ],
+  "8f56c33eab9940dafac5f673052189414053250f": [
+   "TradePlatformUV.png"
+  ],
+  "90b6b8206a20766479d5a4aaa5c28eeb5b344196": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png",
+   "RoboOutpostUV.png",
+   "TradePlatformUV.png"
+  ],
+  "94d0f2b4f8e629a620b45c7a7cdd56ffaa8d5ac9": [
+   "CrafterUV.png",
+   "GeneratorUV.png",
+   "RoboticsFactoryUV.png",
+   "SmallPowerPoleUV.png",
+   "WorkerDrone.png"
+  ],
+  "9cc183dfcdd0db9646fa8e88de0a17c25e78d16e": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "9d532dade49482c6803dea57ee6fa19617d8d7c9": [
+   "BomberDroneUV.png",
+   "SniperDroneUV.png",
+   "WorkerDrone.png"
+  ],
+  "9dea38e381906837cd193835b93882203b44e8cd": [
+   "AssemblerUV.png",
+   "CrafterUV.png"
+  ],
+  "9e79a1d439d13145c5d109dfe77795ee6f149e8e": [],
+  "9f547b58d7d735ac1808cf1802a142f3ecff8446": [
+   "GeneratorUV.png"
+  ],
+  "a20e7e4aef499f2c322e2398b0c0f1fad4108631": [
+   "CrafterUV.png",
+   "GeneratorUV.png"
+  ],
+  "a22a12e4aafeb6c64948ae0c13cd285b8d8cecc6": [],
+  "a4c2a7f372d4fdf6b1adea87e5e8849b04accc70": [
+   "Items2UV.png"
+  ],
+  "a6d2aa7aab1ddcffa0579f8b188219bd78e863d0": [
+   "SniperDroneUV.png",
+   "WorkerDrone.png"
+  ],
+  "a9b258d7273e2a55ee48e7c2c225a5d052fde37f": [],
+  "ab273d49c266a131b5c007c5e31c4e7833d651f8": [
+   "TradePlatformUV.png"
+  ],
+  "ab74ec857524d5b6b075dbda1b4edd6e43dd4334": [
+   "Items2UV.png"
+  ],
+  "b39c48cc2e6a874e121de1aa83228145df76df0b": [
+   "Items2UV.png"
+  ],
+  "b5053e1f824cd20f56b526afd761722ce664410e": [],
+  "b987c67b398faa48e24102b38cde1ea10cdb7c4a": [],
+  "bcaa79e217bfe033abc3c09a271945ceb7da5fdc": [],
+  "bdda861c57d7b8a9f25fa1e981f7736f76fdc5c4": [
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "bf06109944d5deb88b803dbefed65b11a55f7464": [],
+  "bf4e5e8eb283ff69d8af8ffabd068d96a4e3c28c": [
+   "TradePlatformUV.png"
+  ],
+  "c63287701e976977359ae9f687c61993a3adb972": [
+   "RoboOutpostUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "c6f1d640635da7b5141771a3a7b5e91c27a32f7c": [
+   "Items2UV.png"
+  ],
+  "c6f78637b50d7558b56b90c819bfcdac960fe120": [],
+  "cb8a28d1eca8012db27d1af9ff65d0f14aa2654a": [
+   "Items2UV.png"
+  ],
+  "ce1bcda483a218e11c520fee44e0802004ff43ef": [
+   "Items3UV.png"
+  ],
+  "cedca4890e4525a2c59eac82b9ca3e7604179241": [
+   "Items2UV.png"
+  ],
+  "cff32b180544b5ab6dace204cd7e589a39c04103": [
+   "TradePlatformUV.png"
+  ],
+  "d237883d3fcc60e7004fd50a8751dc063a9384f7": [
+   "PlayerBotUV.png",
+   "RoboOutpostUV.png",
+   "TradePlatformUV.png"
+  ],
+  "d2fd33d3cf5e300a16fb28110ac08287aaeac034": [
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "d76c52a99a93434dd9be038121757349070a7661": [
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "d7b30317617cfad187175af044a620865addcbfa": [],
+  "da567554cbf1d558292af57c452e9a9bbbe1c1d0": [
+   "SniperDroneUV.png",
+   "WorkerDrone.png"
+  ],
+  "db138174a1fbec4f6ce9d2a3a07ae7f03673bbbe": [],
+  "db912a2a3237e7e8f9019834d2b188787738e632": [
+   "ArmorWorksDoorUV.png",
+   "ArmorWorksUV.png",
+   "CrafterUV.png",
+   "RoboticsFactoryUV.png",
+   "Tank1UV.png"
+  ],
+  "db93b031de01c7987873f457de837039aecb9c19": [],
+  "dc56f5c86d88bf6b83911e712e69c2443f13823f": [
+   "GeneratorUV.png"
+  ],
+  "de089dd718cdef799ae2d22d14bd5964380ad48e": [
+   "Items2UV.png"
+  ],
+  "def52925dfa4a494099f54fcb5f0a65edc2a20a1": [
+   "UndergroundBeltUV.png"
+  ],
+  "e04108545a6b17bf3d067629ef3d986beb2084e8": [],
+  "e067e6cc5f3497768d4d4f4e6418a26e8a5d9d95": [
+   "TradePlatformUV.png"
+  ],
+  "e152f90bcf648bbce6e4698a0ff1272e696ba597": [],
+  "e19a7b5a8d25bae3ce143d894fc129118757b093": [
+   "Items2UV.png"
+  ],
+  "e2793ffec5079340534802e8e938f1b3a8ef5982": [
+   "LogiChestUV.png",
+   "SmallPowerPoleUV.png"
+  ],
+  "e4875840f459a27ba28ed98ece85c255a4fba7e8": [
+   "SniperDroneUV.png",
+   "WorkerDrone.png"
+  ],
+  "e4cba583f81298311f21e07c84d6c06a37447ced": [
+   "GeneratorUV.png",
+   "RoboOutpostUV.png",
+   "TradePlatformUV.png"
+  ],
+  "e57f84a09169b1048c87d8a5ea156bee5b781da8": [
+   "TradePlatformUV.png"
+  ],
+  "e689a43aa2350a73e425ad5b6556165ed3d42520": [
+   "TradePlatformUV.png"
+  ],
+  "e77e13a0fd14e81895c6ba0c46e1bffb238e8e59": [
+   "Items2UV.png"
+  ],
+  "f08591d64434a872adb5ba003557c4afe7fab629": [],
+  "f0937b9058022d0a9ce3d55185196a354095f041": [
+   "RoboOutpostUV.png"
+  ],
+  "f3d95725180e9e04f111a732b687cdefd9c09c0d": [
+   "AssemblerUV.png",
+   "ElectricFurnaceUV.png",
+   "GeneratorUV.png",
+   "TradePlatformUV.png"
+  ],
+  "f6b1ae2e31d4d64ecea39da4029482e2db6c447e": [],
+  "f897113b084a0726908c4babd33e2c5b054955f6": [
+   "BeltLoaderUV.png"
+  ],
+  "f9503a298f18c7de67f936af74f82925057bfe66": [],
+  "f9dbcbf6402db3a516b99e63e6d04aa0e6f3eb04": [
+   "Items2UV.png"
+  ],
+  "f9f385a2050d84209d24189e07d0bbc9be56378f": [
+   "GeneratorUV.png",
+   "TradePlatformUV.png",
+   "crate.png"
+  ],
+  "fc82cbe6934ee71122341f5268d00e029cc33287": [
+   "PlayerBotUV.png"
+  ],
+  "fe271e757f53dc3c25fdf2479aded6aa3033f953": [
+   "GeneratorUV.png"
+  ],
+  "fe8d5dd5788263215908c18acddba0e4fee57b88": [
+   "RoboOutpostUV.png",
+   "SniperDroneUV.png",
+   "TradePlatformUV.png"
+  ],
+  "ff8bf33261ee3986aedc00e61e7a8be8e22fe0de": []
+ }
+}
